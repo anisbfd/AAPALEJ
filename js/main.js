@@ -27,13 +27,17 @@
     var place = document.querySelector("[data-photo-place]");
     var count = document.querySelector("[data-photo-count]");
     var status = document.querySelector("#hero-photo-status");
+    var caption = document.querySelector(".hero-caption");
+    var hint = document.querySelector(".photo-stack__hint");
 
     if (!stack || !trigger || cards.length < 2) return;
 
     var order = cards.slice();
     var isAnimating = false;
+    var queued = false;
     var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    var animationDuration = 440;
+    var resetDelay = 380;
+    var lockDuration = 460;
 
     function render() {
       order.forEach(function (card, index) {
@@ -62,21 +66,60 @@
     render();
     updateDetails(order[0]);
 
-    trigger.addEventListener("click", function () {
-      if (isAnimating) return;
-
+    function advance() {
       var outgoing = order[0];
+      var animate = !reduceMotion.matches;
+
+      if (caption) caption.classList.remove("is-swapping");
+      if (hint) hint.classList.remove("is-updating");
+
+      // Flush the removed animation classes before changing the slide, so
+      // the card transition starts from its settled position in one step.
+      if (animate && caption) void caption.offsetWidth;
+      if (animate && hint) void hint.offsetWidth;
+
       order = order.slice(1).concat(outgoing);
       render();
+
+      if (!animate) {
+        updateDetails(order[0]);
+        return;
+      }
+
+      outgoing.classList.add("is-leaving");
       updateDetails(order[0]);
+      if (caption) caption.classList.add("is-swapping");
+      if (hint) hint.classList.add("is-updating");
 
       isAnimating = true;
-      window.setTimeout(
-        function () {
-          isAnimating = false;
-        },
-        reduceMotion.matches ? 0 : animationDuration
-      );
+
+      // Once the top photo has flown away, quietly park it at the back and
+      // let it fade in as the new back card.
+      window.setTimeout(function () {
+        outgoing.classList.add("is-returning");
+        outgoing.classList.remove("is-leaving");
+        void outgoing.offsetWidth;
+        window.requestAnimationFrame(function () {
+          outgoing.classList.remove("is-returning");
+        });
+      }, resetDelay);
+
+      window.setTimeout(function () {
+        isAnimating = false;
+        if (queued) {
+          queued = false;
+          advance();
+        }
+      }, lockDuration);
+    }
+
+    trigger.addEventListener("click", function () {
+      if (isAnimating) {
+        // Keep one follow-up click from a fast double-click.
+        queued = true;
+        return;
+      }
+      advance();
     });
   }
 

@@ -59,11 +59,18 @@ activities, exchanges, field gallery, footer.
   - `data-description` — read by screen readers via the live `#hero-photo-status` region.
 - Clicking the stack (or pressing Enter/Space on its overlay button `[data-photo-next]`)
   sends the top photo to the back of the pile; the next photo comes forward. It loops
-  forever through all cards.
+  forever through all cards, and a quick second click during the animation is queued once.
 - Card angles, offsets and depth live in `css/main.css` under
   `.photo-stack__card[data-stack-position="0…3"]`. Copy a card block to add another photo
   (then add a matching `data-stack-position="4"` rule) or remove one; the counter, caption
   and status follow the markup automatically.
+- The transition is layered: the new top card eases forward (`560ms`), the outgoing card
+  flicks out to the right with `.is-leaving`, then is parked at the back with
+  `.is-returning` and fades into the pile. The caption and counter get small
+  `.is-swapping` / `.is-updating` animations, and the refresh icon turns once per click.
+  All of these are disabled under `prefers-reduced-motion: reduce` (the photo swaps
+  instantly). `.hero` uses `overflow-x: clip` so the fly-out never adds a horizontal
+  scrollbar.
 
 ### Activities and filters
 
@@ -105,8 +112,8 @@ activities, exchanges, field gallery, footer.
 `js/main.js` is a single classic script (IIFE) with three small features:
 
 1. **Hero photo stack** — rotates `data-stack-position` on the stack cards (top photo to
-   the back), keeps `aria-hidden` in sync and updates the caption, “1 / 4” counter and
-   `#hero-photo-status` live region.
+   the back), keeps `aria-hidden` in sync, runs the `.is-leaving` / `.is-returning` flight
+   and updates the caption, “1 / 4” counter and `#hero-photo-status` live region.
 2. **Activity filter** — toggles `aria-pressed` on chips, sets `hidden` on non-matching
    cards and writes a status message into `#filter-status`.
 3. **Mobile navigation** — toggles `#mobile-menu` and swaps the menu/close icon. It closes
