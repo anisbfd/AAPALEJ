@@ -9,9 +9,76 @@
  * 2. Mobile navigation: the toggle button shows/hides `#mobile-menu`.
  *    The menu closes on link click, Escape (focus returns to the toggle) and
  *    when the viewport grows to the desktop layout.
+ * 3. Hero photo stack: clicking (or pressing Enter/Space on) the stack sends
+ *    the top photo to the back of the pile, in a loop, and updates the caption,
+ *    counter and screen-reader status.
  */
 (function () {
   "use strict";
+
+  /* ------------------------------------------------------------------------
+     Hero photo stack
+     ------------------------------------------------------------------------ */
+  function initHeroStack() {
+    var stack = document.querySelector("[data-photo-stack]");
+    var trigger = document.querySelector("[data-photo-next]");
+    var cards = stack ? Array.prototype.slice.call(stack.querySelectorAll("[data-photo-card]")) : [];
+    var label = document.querySelector("[data-photo-label]");
+    var place = document.querySelector("[data-photo-place]");
+    var count = document.querySelector("[data-photo-count]");
+    var status = document.querySelector("#hero-photo-status");
+
+    if (!stack || !trigger || cards.length < 2) return;
+
+    var order = cards.slice();
+    var isAnimating = false;
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var animationDuration = 440;
+
+    function render() {
+      order.forEach(function (card, index) {
+        card.setAttribute("data-stack-position", String(index));
+        card.setAttribute("aria-hidden", index === 0 ? "false" : "true");
+      });
+    }
+
+    function updateDetails(card) {
+      var photoNumber = cards.indexOf(card) + 1;
+
+      if (label && card.dataset.caption) label.textContent = card.dataset.caption;
+      if (place && card.dataset.place) place.textContent = card.dataset.place;
+      if (count) count.textContent = photoNumber + " / " + cards.length;
+      if (status) {
+        status.textContent =
+          "Photo " +
+          photoNumber +
+          " of " +
+          cards.length +
+          ": " +
+          (card.dataset.description || card.dataset.caption || "");
+      }
+    }
+
+    render();
+    updateDetails(order[0]);
+
+    trigger.addEventListener("click", function () {
+      if (isAnimating) return;
+
+      var outgoing = order[0];
+      order = order.slice(1).concat(outgoing);
+      render();
+      updateDetails(order[0]);
+
+      isAnimating = true;
+      window.setTimeout(
+        function () {
+          isAnimating = false;
+        },
+        reduceMotion.matches ? 0 : animationDuration
+      );
+    });
+  }
 
   /* ------------------------------------------------------------------------
      Activity filter
@@ -96,6 +163,7 @@
     }
   }
 
+  initHeroStack();
   initActivityFilter();
   initMobileNav();
 })();

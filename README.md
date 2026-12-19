@@ -50,6 +50,21 @@ can be renamed, moved or hosted at a domain root or in a sub-folder without chan
 All copy lives in `index.html`. Each band is marked with a comment: header, hero,
 activities, exchanges, field gallery, footer.
 
+### Hero photo stack
+
+- The hero picture is a pile of four photos in `<div class="photo-stack" data-photo-stack>`.
+  Each photo is a `<span class="photo-stack__card" data-photo-card>` containing a normal
+  `<picture>` (WebP + JPEG fallback) and carrying:
+  - `data-caption` and `data-place` — update the caption line under the stack;
+  - `data-description` — read by screen readers via the live `#hero-photo-status` region.
+- Clicking the stack (or pressing Enter/Space on its overlay button `[data-photo-next]`)
+  sends the top photo to the back of the pile; the next photo comes forward. It loops
+  forever through all cards.
+- Card angles, offsets and depth live in `css/main.css` under
+  `.photo-stack__card[data-stack-position="0…3"]`. Copy a card block to add another photo
+  (then add a matching `data-stack-position="4"` rule) or remove one; the counter, caption
+  and status follow the markup automatically.
+
 ### Activities and filters
 
 - Each card is `<article class="activity-card" data-category="outdoor">`.
@@ -87,11 +102,14 @@ activities, exchanges, field gallery, footer.
 
 ### JavaScript
 
-`js/main.js` is a single classic script (IIFE) with two small features:
+`js/main.js` is a single classic script (IIFE) with three small features:
 
-1. **Activity filter** — toggles `aria-pressed` on chips, sets `hidden` on non-matching
+1. **Hero photo stack** — rotates `data-stack-position` on the stack cards (top photo to
+   the back), keeps `aria-hidden` in sync and updates the caption, “1 / 4” counter and
+   `#hero-photo-status` live region.
+2. **Activity filter** — toggles `aria-pressed` on chips, sets `hidden` on non-matching
    cards and writes a status message into `#filter-status`.
-2. **Mobile navigation** — toggles `#mobile-menu` and swaps the menu/close icon. It closes
+3. **Mobile navigation** — toggles `#mobile-menu` and swaps the menu/close icon. It closes
    when a link is clicked, on Escape (focus returns to the toggle) and when the viewport
    grows to 768px or wider.
 
@@ -103,7 +121,7 @@ All image files live in `images/` and are referenced as `images/…`.
 
 | Purpose               | Files                                      | Size (px)   | Aspect |
 | --------------------- | ------------------------------------------ | ----------- | ------ |
-| Hero                  | `hero-djurdjura.jpg` / `.webp`             | 1600 × 1000 | 16:10  |
+| Hero stack (top)      | `hero-djurdjura.jpg` / `.webp`             | 1600 × 1000 | 16:10  |
 | Activity cards        | `activity-trekking.jpg` / `.webp`          | 1200 × 900  | 4:3    |
 |                       | `activity-workshop.jpg` / `.webp`          | 1200 × 900  | 4:3    |
 |                       | `activity-exchange.jpg` / `.webp`          | 1200 × 900  | 4:3    |
@@ -116,9 +134,12 @@ All image files live in `images/` and are referenced as `images/…`.
 - Each photo is referenced through a `<picture>` with a WebP `<source>` and a JPEG
   fallback. To swap a photo, replace both files keeping the same names (or update the
   `<source>`/`<img>` paths together).
-- Below-the-fold images use `loading="lazy" decoding="async"`; the hero image is eager
-  with `fetchpriority="high"`. Keep `width`/`height` attributes and matching aspect ratios
-  to avoid layout shift.
+- The hero stack also reuses `gallery-spring`, `activity-trekking` and `gallery-coast` for
+  its other three cards (same files as the activity cards and gallery).
+- Below-the-fold images use `loading="lazy" decoding="async"`. All four hero stack photos
+  are eager so every card is ready before the first click; the top one also uses
+  `fetchpriority="high"`. Keep `width`/`height` attributes and matching aspect ratios to
+  avoid layout shift.
 - `favicon.png` (64 px) and `apple-touch-icon.png` (180 px) are in the project root.
 
 **Photo licensing:** current photos are free-licensed Wikimedia Commons placeholders
@@ -154,6 +175,10 @@ index.html   css/   js/   images/   favicon.png   apple-touch-icon.png
 
 - Skip-to-content link as the first focusable element; `main` receives focus on activation.
 - Landmarks: `header`, `nav` (primary + mobile), `main`, `footer`, with `aria-label`s.
+- Hero photo stack: one overlay button labelled “Show next photo” with
+  `aria-describedby` pointing at the `role="status"` photo announcement; non-top photos
+  are `aria-hidden`, focus stays on the button while cycling, and the card transitions
+  are removed under `prefers-reduced-motion`.
 - Activity filters: `aria-pressed`, `aria-controls`, and a visually hidden `role="status"`
   region announcing how many activities are shown.
 - Mobile menu: `aria-expanded` / `aria-controls`, closes on link click, Escape (focus

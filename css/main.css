@@ -783,33 +783,134 @@ video {
 }
 
 .hero-figure {
-  padding: var(--gutter-sm);
-  border: 1px solid var(--color-outline-variant);
-  border-radius: var(--radius-md);
-  background: var(--color-surface-container-lowest);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
 }
 
-.hero-media {
+.hero-stack {
   position: relative;
-  overflow: hidden;
-  aspect-ratio: 16 / 10;
-  border-radius: var(--radius-sm);
-  background: var(--color-surface-container);
+  aspect-ratio: 16 / 10.5;
 }
 
-.hero-media picture,
-.activity-media picture,
-.gallery-frame picture {
+.photo-stack {
   position: absolute;
-  inset: 0;
+  inset: 4% 4.5%;
+  display: grid;
+  margin: 0;
 }
 
-.hero-media img,
-.activity-media img,
-.gallery-frame img {
+.photo-stack__card {
+  position: relative;
+  display: block;
+  grid-area: 1 / 1;
+  overflow: hidden;
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-container-lowest);
+  box-shadow:
+    0 22px 38px -22px rgba(22, 29, 26, 0.5),
+    0 6px 14px rgba(22, 29, 26, 0.08);
+  transform-origin: 50% 88%;
+  transition:
+    transform 440ms cubic-bezier(0.22, 0.68, 0.25, 1),
+    opacity 440ms ease,
+    box-shadow 440ms ease;
+  will-change: transform;
+}
+
+.photo-stack__card[data-stack-position="0"] {
+  z-index: 4;
+  opacity: 1;
+  transform: rotate(-1.4deg) translateY(0) scale(1);
+}
+
+.photo-stack__card[data-stack-position="1"] {
+  z-index: 3;
+  opacity: 0.95;
+  transform: rotate(3.4deg) translate(7px, 5px) scale(0.972);
+}
+
+.photo-stack__card[data-stack-position="2"] {
+  z-index: 2;
+  opacity: 0.88;
+  transform: rotate(-4.6deg) translate(-7px, 8px) scale(0.944);
+}
+
+.photo-stack__card[data-stack-position="3"] {
+  z-index: 1;
+  opacity: 0.8;
+  transform: rotate(6.2deg) translate(5px, 11px) scale(0.916);
+}
+
+.photo-stack__card picture {
+  position: absolute;
+  inset: 6px;
+  display: block;
+  overflow: hidden;
+  border-radius: calc(var(--radius-sm) - 2px);
+}
+
+.photo-stack__card img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+@media (hover: hover) {
+  .hero-stack:hover .photo-stack__card[data-stack-position="0"] {
+    transform: rotate(-1.4deg) translateY(-4px) scale(1.005);
+    box-shadow:
+      0 28px 44px -22px rgba(22, 29, 26, 0.5),
+      0 8px 16px rgba(22, 29, 26, 0.08);
+  }
+}
+
+.photo-stack__hint {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 9px;
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-container-lowest);
+  box-shadow: 0 2px 6px rgba(22, 29, 26, 0.12);
+  color: var(--color-on-surface-variant);
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+  letter-spacing: 0.4px;
+  pointer-events: none;
+}
+
+.photo-stack__hint .material-symbols-outlined {
+  font-size: 15px;
+}
+
+.photo-stack__trigger {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.photo-stack__trigger:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 5px;
 }
 
 .hero-caption {
@@ -817,7 +918,7 @@ video {
   align-items: center;
   justify-content: space-between;
   gap: var(--gutter-md);
-  padding: var(--gutter-md) var(--gutter-sm) var(--gutter-xs);
+  padding: var(--gutter-md) var(--gutter-sm) 0;
 }
 
 .hero-caption__label {
@@ -837,6 +938,16 @@ video {
   font-weight: 500;
   line-height: 14px;
   letter-spacing: 0.5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-stack__card {
+    transition: none;
+  }
+
+  .hero-stack:hover .photo-stack__card[data-stack-position="0"] {
+    transform: rotate(-1.4deg) translateY(0) scale(1);
+  }
 }
 
 /* ==========================================================================
@@ -1275,6 +1386,19 @@ video {
   .gallery-item--narrow .gallery-frame {
     height: 100%;
   }
+}
+
+.activity-media picture,
+.gallery-frame picture {
+  position: absolute;
+  inset: 0;
+}
+
+.activity-media img,
+.gallery-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* ==========================================================================

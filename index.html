@@ -151,23 +151,115 @@
               </div>
 
               <figure class="hero-figure">
-                <div class="hero-media">
-                  <picture>
-                    <source srcset="images/hero-djurdjura.webp" type="image/webp" />
-                    <img
-                      src="images/hero-djurdjura.jpg"
-                      alt="A Kabyle village perched on a green ridge in the Djurdjura mountains of Kabylia"
-                      width="1600"
-                      height="1000"
-                      fetchpriority="high"
-                      decoding="async"
-                    />
-                  </picture>
+                <div class="hero-stack">
+                  <div class="photo-stack" data-photo-stack>
+                    <span
+                      class="photo-stack__card"
+                      data-photo-card
+                      data-stack-position="0"
+                      data-caption="SPRING • DJURDJURA MOUNTAINS"
+                      data-place="KABYLIA, ALGERIA"
+                      data-description="A Kabyle village perched on a green ridge in the Djurdjura mountains."
+                    >
+                      <picture>
+                        <source srcset="images/hero-djurdjura.webp" type="image/webp" />
+                        <img
+                          src="images/hero-djurdjura.jpg"
+                          alt="A Kabyle village perched on a green ridge in the Djurdjura mountains of Kabylia"
+                          width="1600"
+                          height="1000"
+                          fetchpriority="high"
+                          decoding="async"
+                        />
+                      </picture>
+                    </span>
+
+                    <span
+                      class="photo-stack__card"
+                      data-photo-card
+                      data-stack-position="1"
+                      data-caption="WILDFLOWERS • DJURDJURA NATIONAL PARK"
+                      data-place="BOUIRA, ALGERIA"
+                      data-description="Wildflowers blooming on the green slopes of Djurdjura National Park."
+                      aria-hidden="true"
+                    >
+                      <picture>
+                        <source srcset="images/gallery-spring.webp" type="image/webp" />
+                        <img
+                          src="images/gallery-spring.jpg"
+                          alt="Wildflowers blooming on the green slopes of Djurdjura National Park"
+                          width="1200"
+                          height="900"
+                          decoding="async"
+                        />
+                      </picture>
+                    </span>
+
+                    <span
+                      class="photo-stack__card"
+                      data-photo-card
+                      data-stack-position="2"
+                      data-caption="TREKKING • DJURDJURA NATIONAL PARK"
+                      data-place="BOUIRA, ALGERIA"
+                      data-description="A mountain trail through Djurdjura National Park near Bouira."
+                      aria-hidden="true"
+                    >
+                      <picture>
+                        <source srcset="images/activity-trekking.webp" type="image/webp" />
+                        <img
+                          src="images/activity-trekking.jpg"
+                          alt="A mountain trail through Djurdjura National Park near Bouira"
+                          width="1200"
+                          height="900"
+                          decoding="async"
+                        />
+                      </picture>
+                    </span>
+
+                    <span
+                      class="photo-stack__card"
+                      data-photo-card
+                      data-stack-position="3"
+                      data-caption="COASTAL CAMP • TIPAZA"
+                      data-place="TIPAZA, ALGERIA"
+                      data-description="Turquoise sea and a sandy beach on the Tipaza coast."
+                      aria-hidden="true"
+                    >
+                      <picture>
+                        <source srcset="images/gallery-coast.webp" type="image/webp" />
+                        <img
+                          src="images/gallery-coast.jpg"
+                          alt="Turquoise sea and a sandy beach on the Tipaza coast"
+                          width="1600"
+                          height="900"
+                          decoding="async"
+                        />
+                      </picture>
+                    </span>
+                  </div>
+
+                  <span class="photo-stack__hint" aria-hidden="true">
+                    <span class="photo-stack__count" data-photo-count>1 / 4</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">autorenew</span>
+                  </span>
+
+                  <button
+                    type="button"
+                    class="photo-stack__trigger"
+                    data-photo-next
+                    aria-label="Show next photo"
+                    aria-describedby="hero-photo-status"
+                  ></button>
                 </div>
+
                 <figcaption class="hero-caption">
-                  <span class="hero-caption__label">SPRING • DJURDJURA MOUNTAINS</span>
-                  <span class="hero-caption__place">KABYLIA, ALGERIA</span>
+                  <span class="hero-caption__label" data-photo-label>SPRING • DJURDJURA MOUNTAINS</span>
+                  <span class="hero-caption__place" data-photo-place>KABYLIA, ALGERIA</span>
                 </figcaption>
+
+                <p class="sr-only" id="hero-photo-status" role="status">
+                  Photo 1 of 4: A Kabyle village perched on a green ridge in the Djurdjura mountains.
+                </p>
               </figure>
             </div>
           </div>
