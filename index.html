@@ -25,19 +25,19 @@
       content="Weekend mountain hikes, creative workshops and inter-wilaya youth exchanges in Timezrit, Bouira."
     />
     <!-- TODO: use an absolute URL (https://your-domain.example/images/og-image.jpg) once the domain is live -->
-    <meta property="og:image" content="/images/og-image.jpg" />
+    <meta property="og:image" content="images/og-image.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Aapalej Timezrit — Outdoor, Leisure &amp; Youth Exchanges" />
     <meta
       name="twitter:description"
       content="Weekend mountain hikes, creative workshops and inter-wilaya youth exchanges in Timezrit, Bouira."
     />
-    <meta name="twitter:image" content="/images/og-image.jpg" />
+    <meta name="twitter:image" content="images/og-image.jpg" />
 
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
-    <!-- Fonts -->
+    <!-- Fonts & icons (loaded from Google Fonts) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -48,177 +48,125 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
       rel="stylesheet"
     />
+
+    <link rel="stylesheet" href="css/main.css" />
   </head>
 
-  <body class="bg-surface text-on-surface font-body antialiased">
-    <a
-      href="#top"
-      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-primary focus:px-gutter-md focus:py-2.5 focus:font-headline focus:text-label-lg focus:text-on-primary"
-    >
-      Skip to main content
-    </a>
+  <body>
+    <a href="#top" class="skip-link">Skip to main content</a>
 
-    <div class="min-h-screen flex flex-col">
+    <div class="page">
       <!-- ==================================================================
            Header
            ================================================================== -->
-      <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
-        <div
-          class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md"
-        >
-          <a
-            href="#top"
-            class="flex items-center gap-gutter-sm shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            aria-label="Aapalej Timezrit — back to top"
-          >
-            <img
-              src="/images/logo-emblem.png"
-              alt=""
-              width="40"
-              height="40"
-              class="h-10 w-10 rounded-md border border-outline-variant object-cover"
-            />
-            <span class="flex flex-col md:hidden lg:flex">
-              <span class="font-headline text-title-lg leading-tight text-on-surface">Aapalej Timezrit</span>
-              <span class="hidden sm:block font-label text-label-sm text-on-surface-variant mt-0.5">
-                PLEIN AIR • LOISIRS • ÉCHANGES
-              </span>
+      <header class="site-header">
+        <div class="container header-bar">
+          <a href="#top" class="brand" aria-label="Aapalej Timezrit — back to top">
+            <img src="images/logo-emblem.png" alt="" width="40" height="40" class="brand__logo" />
+            <span class="brand__text">
+              <span class="brand__name">Aapalej Timezrit</span>
+              <span class="brand__tagline">PLEIN AIR • LOISIRS • ÉCHANGES</span>
             </span>
           </a>
 
-          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg lg:gap-gutter-xl">
+          <nav aria-label="Primary navigation" class="primary-nav">
             <a href="#activities" class="nav-link">Activities</a>
             <a href="#exchanges" class="nav-link">Youth exchanges</a>
             <a href="#field-notes" class="nav-link">Field gallery</a>
             <a href="#about" class="nav-link">About</a>
           </nav>
 
-          <div class="flex items-center gap-gutter-sm shrink-0">
-            <a href="#activities" class="btn btn-primary hidden sm:inline-flex py-2.5">Join an outing</a>
+          <div class="header-actions">
+            <a href="#activities" class="btn btn-primary header-cta">Join an outing</a>
 
             <button
               type="button"
-              class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-md border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+              class="nav-toggle"
               aria-controls="mobile-menu"
               aria-expanded="false"
               aria-label="Open menu"
               data-mobile-nav-toggle
             >
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true" data-icon="open">menu</span>
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true" data-icon="close" hidden>close</span>
+              <span class="material-symbols-outlined icon-24" aria-hidden="true" data-icon="open">menu</span>
+              <span class="material-symbols-outlined icon-24" aria-hidden="true" data-icon="close" hidden>close</span>
             </button>
           </div>
         </div>
 
         <!-- Mobile navigation panel -->
-        <nav
-          id="mobile-menu"
-          aria-label="Mobile navigation"
-          class="md:hidden absolute inset-x-0 top-full z-40 border-b border-outline-variant bg-surface shadow-lg"
-          data-mobile-nav-menu
-          hidden
-        >
-          <div class="max-w-[1280px] mx-auto px-gutter-md py-gutter-md flex flex-col">
-            <a
-              href="#activities"
-              class="flex items-center rounded-md px-3 py-3 font-headline text-title-lg text-on-surface hover:bg-surface-container-low hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            >
-              Activities
-            </a>
-            <a
-              href="#exchanges"
-              class="flex items-center rounded-md px-3 py-3 font-headline text-title-lg text-on-surface hover:bg-surface-container-low hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            >
-              Youth exchanges
-            </a>
-            <a
-              href="#field-notes"
-              class="flex items-center rounded-md px-3 py-3 font-headline text-title-lg text-on-surface hover:bg-surface-container-low hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            >
-              Field gallery
-            </a>
-            <a
-              href="#about"
-              class="flex items-center rounded-md px-3 py-3 font-headline text-title-lg text-on-surface hover:bg-surface-container-low hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            >
-              About
-            </a>
-            <a href="#activities" class="btn btn-primary mt-gutter-sm">Join an outing</a>
+        <nav id="mobile-menu" aria-label="Mobile navigation" class="mobile-nav" data-mobile-nav-menu hidden>
+          <div class="mobile-nav__inner">
+            <a href="#activities" class="mobile-nav__link">Activities</a>
+            <a href="#exchanges" class="mobile-nav__link">Youth exchanges</a>
+            <a href="#field-notes" class="mobile-nav__link">Field gallery</a>
+            <a href="#about" class="mobile-nav__link">About</a>
+            <a href="#activities" class="btn btn-primary mobile-nav__cta">Join an outing</a>
           </div>
         </nav>
       </header>
 
-      <main id="top" tabindex="-1" class="flex-1 outline-none">
+      <main id="top" tabindex="-1" class="page-main">
         <!-- ================================================================
              Hero
              ================================================================ -->
-        <section class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-12 lg:py-section">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
-              <div
-                class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant"
-              >
-                <span class="material-symbols-outlined text-[16px] text-secondary" aria-hidden="true">explore</span>
-                <span class="font-label text-label-md text-secondary">TIMEZRIT • BOUIRA / KABYLIA</span>
-              </div>
-
-              <h1
-                class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance"
-              >
-                Outdoors, leisure, and youth exchanges in Timezrit.
-              </h1>
-
-              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
-                Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes. Every weekend we head into
-                the trails, run creative community workshops, and host inter-wilaya camps for young people.
-              </p>
-
-              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                <a href="#activities" class="btn btn-primary">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">hiking</span>
-                  <span>Explore activities</span>
-                </a>
-                <a href="#exchanges" class="btn btn-secondary">View exchange calendar</a>
-              </div>
-
-              <!-- Key metrics -->
-              <div class="grid grid-cols-3 gap-gutter-md pt-gutter-lg border-t border-outline-variant">
-                <div class="flex flex-col gap-1">
-                  <span class="font-headline text-headline-md text-on-surface tabular-nums">28+</span>
-                  <span class="font-body text-body-sm text-on-surface-variant">Annual outings</span>
+        <section class="hero">
+          <div class="container section-pad">
+            <div class="hero-grid">
+              <div class="hero-copy">
+                <div class="hero-badge">
+                  <span class="material-symbols-outlined icon-16" aria-hidden="true">explore</span>
+                  <span>TIMEZRIT • BOUIRA / KABYLIA</span>
                 </div>
-                <div class="flex flex-col gap-1">
-                  <span class="font-headline text-headline-md text-secondary tabular-nums">14</span>
-                  <span class="font-body text-body-sm text-on-surface-variant">Partner wilayas</span>
+
+                <h1 class="hero-title">Outdoors, leisure, and youth exchanges in Timezrit.</h1>
+
+                <p class="hero-lead">
+                  Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes. Every weekend we head into
+                  the trails, run creative community workshops, and host inter-wilaya camps for young people.
+                </p>
+
+                <div class="hero-actions">
+                  <a href="#activities" class="btn btn-primary">
+                    <span class="material-symbols-outlined icon-18" aria-hidden="true">hiking</span>
+                    <span>Explore activities</span>
+                  </a>
+                  <a href="#exchanges" class="btn btn-secondary">View exchange calendar</a>
                 </div>
-                <div class="flex flex-col gap-1">
-                  <span class="font-headline text-headline-md text-primary tabular-nums">320</span>
-                  <span class="font-body text-body-sm text-on-surface-variant">Active youth</span>
+
+                <!-- Key metrics -->
+                <div class="metrics">
+                  <div class="metric">
+                    <span class="metric__value">28+</span>
+                    <span class="metric__label">Annual outings</span>
+                  </div>
+                  <div class="metric">
+                    <span class="metric__value tone-secondary">14</span>
+                    <span class="metric__label">Partner wilayas</span>
+                  </div>
+                  <div class="metric">
+                    <span class="metric__value tone-primary">320</span>
+                    <span class="metric__label">Active youth</span>
+                  </div>
                 </div>
               </div>
-            </div>
 
-            <div class="lg:col-span-6">
-              <figure class="rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-sm">
-                <div class="rounded-sm overflow-hidden aspect-[16/10] bg-surface-container">
+              <figure class="hero-figure">
+                <div class="hero-media">
                   <picture>
-                    <source srcset="/images/hero-djurdjura.webp" type="image/webp" />
+                    <source srcset="images/hero-djurdjura.webp" type="image/webp" />
                     <img
-                      src="/images/hero-djurdjura.jpg"
+                      src="images/hero-djurdjura.jpg"
                       alt="A Kabyle village perched on a green ridge in the Djurdjura mountains of Kabylia"
                       width="1600"
                       height="1000"
                       fetchpriority="high"
                       decoding="async"
-                      class="w-full h-full object-cover"
                     />
                   </picture>
                 </div>
-                <figcaption class="px-gutter-sm pt-gutter-md pb-gutter-xs flex items-center justify-between gap-gutter-md">
-                  <span class="font-label text-label-md text-on-surface-variant tabular-nums">
-                    SPRING • DJURDJURA MOUNTAINS
-                  </span>
-                  <span class="font-label text-label-sm text-secondary">KABYLIA, ALGERIA</span>
+                <figcaption class="hero-caption">
+                  <span class="hero-caption__label">SPRING • DJURDJURA MOUNTAINS</span>
+                  <span class="hero-caption__place">KABYLIA, ALGERIA</span>
                 </figcaption>
               </figure>
             </div>
@@ -228,25 +176,20 @@
         <!-- ================================================================
              Activities explorer (filterable cards)
              ================================================================ -->
-        <section
-          id="activities"
-          class="bg-surface-container-low border-y border-outline-variant py-12 lg:py-section"
-        >
-          <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
-              <div class="flex flex-col gap-gutter-sm max-w-xl">
-                <span class="font-label text-label-md text-primary">PROGRAM 2026</span>
-                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
-                  Explore association activities
-                </h2>
-                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+        <section id="activities" class="band--activities">
+          <div class="container section-pad stack-xl">
+            <div class="section-head">
+              <div class="section-head__copy">
+                <span class="overline tone-primary">PROGRAM 2026</span>
+                <h2 class="section-title">Explore association activities</h2>
+                <p class="section-text">
                   Filter by track to find upcoming mountain hikes, creative leisure workshops, and regional
                   youth exchanges.
                 </p>
               </div>
 
-              <!-- Filter chips (selected state is driven by aria-pressed) -->
-              <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter activities by category">
+              <!-- Filter chips (selected state is driven by aria-pressed in CSS) -->
+              <div class="filter-group" role="group" aria-label="Filter activities by category">
                 <button
                   type="button"
                   class="chip-filter"
@@ -289,128 +232,106 @@
             <p id="filter-status" class="sr-only" role="status"></p>
 
             <!-- Activity cards -->
-            <div id="activity-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <div id="activity-grid" class="activity-grid">
               <!-- Card: Outdoor -->
-              <article
-                class="activity-card h-full flex flex-col justify-between rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-secondary"
-                data-category="outdoor"
-              >
-                <div class="flex flex-col">
-                  <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+              <article class="activity-card" data-category="outdoor">
+                <div class="activity-card__body">
+                  <div class="activity-media">
                     <picture>
-                      <source srcset="/images/activity-trekking.webp" type="image/webp" />
+                      <source srcset="images/activity-trekking.webp" type="image/webp" />
                       <img
-                        src="/images/activity-trekking.jpg"
+                        src="images/activity-trekking.jpg"
                         alt="Green mountain slopes and a distant valley in Djurdjura National Park, Bouira"
                         width="1200"
                         height="900"
                         loading="lazy"
                         decoding="async"
-                        class="w-full h-full object-cover"
                       />
                     </picture>
                   </div>
-                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                    <div class="flex items-center justify-between gap-2">
-                      <span class="font-label text-label-sm text-secondary">OUTDOOR • TREKKING</span>
-                      <span class="font-label text-label-sm text-on-surface-variant tabular-nums">14 KM</span>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag">OUTDOOR • TREKKING</span>
+                      <span class="activity-card__meta-value">14 KM</span>
                     </div>
-                    <h3 class="font-headline text-title-lg text-on-surface">Djurdjura Ridge Expedition</h3>
-                    <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                    <h3 class="activity-card__title">Djurdjura Ridge Expedition</h3>
+                    <p class="activity-card__description">
                       Guided mountain hike, map reading, and leave-no-trace bivouac orientation for youth aged
                       16–26.
                     </p>
                   </div>
                 </div>
-                <footer
-                  class="px-gutter-lg py-gutter-md border-t border-outline-variant flex items-center justify-between gap-2"
-                >
-                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums">
-                    24 APR 2026 • 18/25 SPOTS
-                  </span>
-                  <a href="#exchanges" class="font-headline text-label-lg text-primary hover:underline">Reserve spot</a>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value">24 APR 2026 • 18/25 SPOTS</span>
+                  <a href="#exchanges" class="text-link">Reserve spot</a>
                 </footer>
               </article>
 
               <!-- Card: Leisure & Culture -->
-              <article
-                class="activity-card h-full flex flex-col justify-between rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary"
-                data-category="leisure"
-              >
-                <div class="flex flex-col">
-                  <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+              <article class="activity-card" data-category="leisure">
+                <div class="activity-card__body">
+                  <div class="activity-media">
                     <picture>
-                      <source srcset="/images/activity-workshop.webp" type="image/webp" />
+                      <source srcset="images/activity-workshop.webp" type="image/webp" />
                       <img
-                        src="/images/activity-workshop.jpg"
+                        src="images/activity-workshop.jpg"
                         alt="An olive grove in bloom with wildflowers in the Redjas countryside, Algeria"
                         width="1200"
                         height="900"
                         loading="lazy"
                         decoding="async"
-                        class="w-full h-full object-cover"
                       />
                     </picture>
                   </div>
-                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                    <div class="flex items-center justify-between gap-2">
-                      <span class="font-label text-label-sm text-primary">LEISURE • WORKSHOP</span>
-                      <span class="font-label text-label-sm text-on-surface-variant tabular-nums">1 DAY</span>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag">LEISURE • WORKSHOP</span>
+                      <span class="activity-card__meta-value">1 DAY</span>
                     </div>
-                    <h3 class="font-headline text-title-lg text-on-surface">Olive Grove Sketch &amp; Photo Lab</h3>
-                    <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                    <h3 class="activity-card__title">Olive Grove Sketch &amp; Photo Lab</h3>
+                    <p class="activity-card__description">
                       Outdoor field photography, nature journaling, and acoustic music circle in the Timezrit
                       valley.
                     </p>
                   </div>
                 </div>
-                <footer
-                  class="px-gutter-lg py-gutter-md border-t border-outline-variant flex items-center justify-between gap-2"
-                >
-                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums">02 MAY 2026 • OPEN</span>
-                  <a href="#exchanges" class="font-headline text-label-lg text-primary hover:underline">Join workshop</a>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value">02 MAY 2026 • OPEN</span>
+                  <a href="#exchanges" class="text-link">Join workshop</a>
                 </footer>
               </article>
 
               <!-- Card: Youth Exchange -->
-              <article
-                class="activity-card h-full flex flex-col justify-between rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-tertiary"
-                data-category="exchange"
-              >
-                <div class="flex flex-col">
-                  <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+              <article class="activity-card" data-category="exchange">
+                <div class="activity-card__body">
+                  <div class="activity-media">
                     <picture>
-                      <source srcset="/images/activity-exchange.webp" type="image/webp" />
+                      <source srcset="images/activity-exchange.webp" type="image/webp" />
                       <img
-                        src="/images/activity-exchange.jpg"
+                        src="images/activity-exchange.jpg"
                         alt="Fishing boats in a rocky cove at Tipaza on the Algerian coast"
                         width="1200"
                         height="900"
                         loading="lazy"
                         decoding="async"
-                        class="w-full h-full object-cover"
                       />
                     </picture>
                   </div>
-                  <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                    <div class="flex items-center justify-between gap-2">
-                      <span class="font-label text-label-sm text-tertiary">YOUTH EXCHANGE</span>
-                      <span class="font-label text-label-sm text-on-surface-variant tabular-nums">4 DAYS</span>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag">YOUTH EXCHANGE</span>
+                      <span class="activity-card__meta-value">4 DAYS</span>
                     </div>
-                    <h3 class="font-headline text-title-lg text-on-surface">Timezrit × Tipaza Coastal Camp</h3>
-                    <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                    <h3 class="activity-card__title">Timezrit × Tipaza Coastal Camp</h3>
+                    <p class="activity-card__description">
                       Inter-wilaya youth exchange combining coastal heritage walks, theater games, and beach
                       stewardship.
                     </p>
                   </div>
                 </div>
-                <footer
-                  class="px-gutter-lg py-gutter-md border-t border-outline-variant flex items-center justify-between gap-2"
-                >
-                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums">
-                    15–18 MAY 2026 • 6 SPOTS LEFT
-                  </span>
-                  <a href="#exchanges" class="font-headline text-label-lg text-primary hover:underline">Apply now</a>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value">15–18 MAY 2026 • 6 SPOTS LEFT</span>
+                  <a href="#exchanges" class="text-link">Apply now</a>
                 </footer>
               </article>
             </div>
@@ -420,106 +341,92 @@
         <!-- ================================================================
              Youth exchange calendar & association pillars
              ================================================================ -->
-        <section id="exchanges" class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-12 lg:py-section">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
-            <!-- Mission & pillars -->
-            <div id="about" class="lg:col-span-5 flex flex-col gap-gutter-lg">
-              <div class="flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-md text-secondary">EXCHANGE CALENDAR</span>
-                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
-                  Connecting Timezrit youth across Algeria
-                </h2>
-                <p class="font-body text-body-md text-on-surface-variant text-pretty">
-                  As part of the national network of plein air and youth leisure associations, Aapalej Timezrit
-                  organizes seasonal exchanges with partner clubs from Boumerdès to Timimoun.
-                </p>
-              </div>
-
-              <div class="flex flex-col gap-gutter-md">
-                <div
-                  class="p-gutter-md rounded-md border border-outline-variant bg-surface-container-lowest flex items-start gap-gutter-md"
-                >
-                  <span class="material-symbols-outlined text-[22px] text-secondary shrink-0 mt-0.5" aria-hidden="true">
-                    camping
-                  </span>
-                  <div class="flex flex-col gap-1">
-                    <h3 class="font-headline text-title-lg text-on-surface">Plein Air &amp; Eco-Trekking</h3>
-                    <p class="font-body text-body-sm text-on-surface-variant">
-                      Safe, volunteer-led hikes, mountain camps, and environmental conservation days.
-                    </p>
-                  </div>
+        <section id="exchanges" class="exchanges">
+          <div class="container section-pad">
+            <div class="exchanges-grid">
+              <!-- Mission & pillars -->
+              <div id="about" class="exchanges-about">
+                <div class="exchanges-about__header">
+                  <span class="overline tone-secondary">EXCHANGE CALENDAR</span>
+                  <h2 class="section-title">Connecting Timezrit youth across Algeria</h2>
+                  <p class="section-text">
+                    As part of the national network of plein air and youth leisure associations, Aapalej Timezrit
+                    organizes seasonal exchanges with partner clubs from Boumerdès to Timimoun.
+                  </p>
                 </div>
 
-                <div
-                  class="p-gutter-md rounded-md border border-outline-variant bg-surface-container-lowest flex items-start gap-gutter-md"
-                >
-                  <span class="material-symbols-outlined text-[22px] text-primary shrink-0 mt-0.5" aria-hidden="true">
-                    palette
-                  </span>
-                  <div class="flex flex-col gap-1">
-                    <h3 class="font-headline text-title-lg text-on-surface">Creative Leisure</h3>
-                    <p class="font-body text-body-sm text-on-surface-variant">
-                      Weekend photography, theater, board-game clubs, and youth leadership ateliers.
-                    </p>
+                <div class="pillars">
+                  <div class="pillar">
+                    <span class="material-symbols-outlined pillar__icon tone-secondary" aria-hidden="true"
+                      >camping</span
+                    >
+                    <div class="pillar__content">
+                      <h3 class="pillar__title">Plein Air &amp; Eco-Trekking</h3>
+                      <p class="pillar__text">
+                        Safe, volunteer-led hikes, mountain camps, and environmental conservation days.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="pillar">
+                    <span class="material-symbols-outlined pillar__icon tone-primary" aria-hidden="true"
+                      >palette</span
+                    >
+                    <div class="pillar__content">
+                      <h3 class="pillar__title">Creative Leisure</h3>
+                      <p class="pillar__text">
+                        Weekend photography, theater, board-game clubs, and youth leadership ateliers.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
 
-            <!-- Upcoming exchange timeline -->
-            <div
-              class="lg:col-span-7 rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg"
-            >
-              <div class="flex items-center justify-between gap-gutter-md pb-gutter-md border-b border-outline-variant">
-                <h3 class="font-headline text-headline-sm text-on-surface">2026 Season Schedule</h3>
-                <span class="font-label text-label-sm text-tertiary px-2.5 py-1 rounded-full bg-surface-variant">
-                  REGISTRATIONS OPEN
-                </span>
-              </div>
-
-              <div class="flex flex-col divide-y divide-outline-variant">
-                <div class="py-gutter-md first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
-                  <div class="flex flex-col gap-1">
-                    <span class="font-label text-label-md text-secondary tabular-nums">24 APR 2026</span>
-                    <h4 class="font-headline text-title-lg text-on-surface">Djurdjura Spring Ridge Trek</h4>
-                    <p class="font-body text-body-sm text-on-surface-variant">
-                      Departure from Timezrit Youth House at 06:30
-                    </p>
-                  </div>
-                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums shrink-0">18 / 25 SPOTS</span>
+              <!-- Upcoming exchange timeline -->
+              <div class="schedule-card">
+                <div class="schedule-card__header">
+                  <h3 class="schedule-card__title">2026 Season Schedule</h3>
+                  <span class="schedule-badge tone-tertiary">REGISTRATIONS OPEN</span>
                 </div>
 
-                <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
-                  <div class="flex flex-col gap-1">
-                    <span class="font-label text-label-md text-tertiary tabular-nums">15–18 MAY 2026</span>
-                    <h4 class="font-headline text-title-lg text-on-surface">Inter-Wilaya Exchange: Tipaza Coast</h4>
-                    <p class="font-body text-body-sm text-on-surface-variant">
-                      Hosted with LAPALEJ Tipaza • Accommodation &amp; meals included
-                    </p>
+                <div class="schedule-list">
+                  <div class="schedule-item">
+                    <div class="schedule-item__main">
+                      <span class="schedule-item__date tone-secondary">24 APR 2026</span>
+                      <h4 class="schedule-item__title">Djurdjura Spring Ridge Trek</h4>
+                      <p class="schedule-item__note">Departure from Timezrit Youth House at 06:30</p>
+                    </div>
+                    <span class="schedule-item__status tone-muted">18 / 25 SPOTS</span>
                   </div>
-                  <span class="font-label text-label-sm text-tertiary tabular-nums shrink-0">6 SPOTS LEFT</span>
-                </div>
 
-                <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
-                  <div class="flex flex-col gap-1">
-                    <span class="font-label text-label-md text-primary tabular-nums">06 JUN 2026</span>
-                    <h4 class="font-headline text-title-lg text-on-surface">World Environment Day Trail Cleanup</h4>
-                    <p class="font-body text-body-sm text-on-surface-variant">
-                      Open community action across Timezrit forest paths
-                    </p>
+                  <div class="schedule-item">
+                    <div class="schedule-item__main">
+                      <span class="schedule-item__date tone-tertiary">15–18 MAY 2026</span>
+                      <h4 class="schedule-item__title">Inter-Wilaya Exchange: Tipaza Coast</h4>
+                      <p class="schedule-item__note">
+                        Hosted with LAPALEJ Tipaza • Accommodation &amp; meals included
+                      </p>
+                    </div>
+                    <span class="schedule-item__status tone-tertiary">6 SPOTS LEFT</span>
                   </div>
-                  <span class="font-label text-label-sm text-secondary shrink-0">OPEN TO ALL</span>
-                </div>
 
-                <div class="py-gutter-md last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
-                  <div class="flex flex-col gap-1">
-                    <span class="font-label text-label-md text-secondary tabular-nums">10–19 JUL 2026</span>
-                    <h4 class="font-headline text-title-lg text-on-surface">National Summer Youth Camp</h4>
-                    <p class="font-body text-body-sm text-on-surface-variant">
-                      Annual ten-day outdoor leadership &amp; cultural exchange
-                    </p>
+                  <div class="schedule-item">
+                    <div class="schedule-item__main">
+                      <span class="schedule-item__date tone-primary">06 JUN 2026</span>
+                      <h4 class="schedule-item__title">World Environment Day Trail Cleanup</h4>
+                      <p class="schedule-item__note">Open community action across Timezrit forest paths</p>
+                    </div>
+                    <span class="schedule-item__status tone-secondary">OPEN TO ALL</span>
                   </div>
-                  <span class="font-label text-label-sm text-on-surface-variant shrink-0">EARLY LIST</span>
+
+                  <div class="schedule-item">
+                    <div class="schedule-item__main">
+                      <span class="schedule-item__date tone-secondary">10–19 JUL 2026</span>
+                      <h4 class="schedule-item__title">National Summer Youth Camp</h4>
+                      <p class="schedule-item__note">Annual ten-day outdoor leadership &amp; cultural exchange</p>
+                    </div>
+                    <span class="schedule-item__status tone-muted">EARLY LIST</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -529,60 +436,52 @@
         <!-- ================================================================
              Field gallery
              ================================================================ -->
-        <section id="field-notes" class="bg-surface-container border-t border-outline-variant py-12 lg:py-section">
-          <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
-              <div class="flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-md text-primary">FROM THE FIELD</span>
-                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
-                  Moments from recent outings
-                </h2>
+        <section id="field-notes" class="band--field">
+          <div class="container section-pad stack-xl">
+            <div class="gallery-head">
+              <div class="gallery-head__copy">
+                <span class="overline tone-primary">FROM THE FIELD</span>
+                <h2 class="section-title">Moments from recent outings</h2>
               </div>
               <a
                 href="https://www.facebook.com/lapalej.timezrit/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-secondary self-start px-gutter-md py-2.5"
+                class="btn btn-secondary gallery-follow"
               >
                 <span>Follow on Facebook</span>
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                <span class="material-symbols-outlined icon-18" aria-hidden="true">arrow_outward</span>
                 <span class="sr-only">(opens in a new tab)</span>
               </a>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
-              <figure
-                class="md:col-span-7 rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-sm"
-              >
-                <div class="aspect-[16/9] rounded-sm overflow-hidden">
+            <div class="gallery-grid">
+              <figure class="gallery-item gallery-item--wide">
+                <div class="gallery-frame">
                   <picture>
-                    <source srcset="/images/gallery-coast.webp" type="image/webp" />
+                    <source srcset="images/gallery-coast.webp" type="image/webp" />
                     <img
-                      src="/images/gallery-coast.jpg"
+                      src="images/gallery-coast.jpg"
                       alt="Sunlight breaking over the Mediterranean coast near Tipaza, Algeria"
                       width="1600"
                       height="900"
                       loading="lazy"
                       decoding="async"
-                      class="w-full h-full object-cover"
                     />
                   </picture>
                 </div>
               </figure>
-              <figure
-                class="md:col-span-5 rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-sm"
-              >
-                <div class="aspect-[4/3] md:h-full w-full rounded-sm overflow-hidden">
+              <figure class="gallery-item gallery-item--narrow">
+                <div class="gallery-frame">
                   <picture>
-                    <source srcset="/images/gallery-spring.webp" type="image/webp" />
+                    <source srcset="images/gallery-spring.webp" type="image/webp" />
                     <img
-                      src="/images/gallery-spring.jpg"
+                      src="images/gallery-spring.jpg"
                       alt="A lush green valley below the Djurdjura mountains in springtime"
                       width="1200"
                       height="900"
                       loading="lazy"
                       decoding="async"
-                      class="w-full h-full object-cover"
                     />
                   </picture>
                 </div>
@@ -595,38 +494,36 @@
       <!-- ==================================================================
            Footer
            ================================================================== -->
-      <footer class="bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
-        <div
-          class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-10 flex flex-col gap-gutter-lg"
-        >
-          <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
-            <div class="flex items-center gap-gutter-md">
-              <div class="w-10 h-10 rounded-md overflow-hidden border border-outline-variant shrink-0">
+      <footer class="site-footer">
+        <div class="container footer__inner">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <div class="footer__logo-wrap">
                 <img
-                  src="/images/logo-emblem.png"
+                  src="images/logo-emblem.png"
                   alt="Aapalej Timezrit logo"
                   width="40"
                   height="40"
                   loading="lazy"
-                  class="w-full h-full object-cover"
+                  class="footer__logo"
                 />
               </div>
-              <div class="flex flex-col">
-                <span class="font-headline text-title-lg text-inverse-on-surface">Aapalej Timezrit</span>
-                <span class="font-body text-body-sm text-inverse-on-surface opacity-80">
+              <div class="footer__brand-text">
+                <span class="footer__name">Aapalej Timezrit</span>
+                <span class="footer__desc">
                   Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes
                 </span>
               </div>
             </div>
 
-            <div class="flex flex-wrap items-center gap-gutter-lg">
+            <div class="footer__links">
               <a href="#activities" class="footer-link">Activities</a>
               <a href="#exchanges" class="footer-link">Exchanges</a>
               <a
                 href="https://www.facebook.com/lapalej.timezrit/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="footer-link text-inverse-primary"
+                class="footer-link footer-link--accent"
               >
                 Facebook Page
                 <span class="sr-only">(opens in a new tab)</span>
@@ -634,26 +531,18 @@
             </div>
           </div>
 
-          <details class="border-t border-inverse-on-surface/15 pt-gutter-md">
-            <summary
-              class="cursor-pointer rounded-sm font-body text-body-sm text-inverse-on-surface/80 transition-colors duration-state-change ease-state-change hover:text-inverse-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
-            >
-              Photo credits &amp; licenses
-            </summary>
-            <ul
-              class="mt-gutter-md grid grid-cols-1 md:grid-cols-2 gap-x-gutter-lg gap-y-gutter-sm font-body text-body-sm text-inverse-on-surface/70"
-            >
+          <details class="credits">
+            <summary class="credits__summary">Photo credits &amp; licenses</summary>
+            <ul class="credits__list">
               <li>
                 “Village perché (Djurdjura)” by Rabah2204 —
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://commons.wikimedia.org/wiki/File:Village_perch%C3%A9_(Djurdjura).jpg"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Wikimedia Commons</a
                 >,
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://creativecommons.org/licenses/by-sa/4.0/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -664,14 +553,12 @@
               <li>
                 “Merveilleux printemps (Djurdjura National Park)” by Rabah2204 —
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://commons.wikimedia.org/wiki/File:Merveilleux_printemps_(Djurdjura_National_Park).jpg"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Wikimedia Commons</a
                 >,
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://creativecommons.org/licenses/by-sa/4.0/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -682,14 +569,12 @@
               <li>
                 “Parc national djurdjura, Bouira, Algerie” by Amine.Bentoutah —
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://commons.wikimedia.org/wiki/File:Parc_national_djurdjura,_Bouira,_Algerie.jpg"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Wikimedia Commons</a
                 >,
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://creativecommons.org/licenses/by-sa/3.0/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -701,14 +586,12 @@
                 “A View of Chamomile flowers inside olive groves in the endagered rural province of Redjas” by
                 Souhil.Benaskeur —
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://commons.wikimedia.org/wiki/File:A_View_of_Chamomile_flowers_inside_olive_groves_in_the_endagered_rural_province_of_Redjas.jpg"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Wikimedia Commons</a
                 >,
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://creativecommons.org/licenses/by-sa/3.0/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -719,14 +602,12 @@
               <li>
                 “Tipaza Beach 2019 2” by Mohamed99001 —
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://commons.wikimedia.org/wiki/File:Tipaza_Beach_2019_2.jpg"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Wikimedia Commons</a
                 >,
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://creativecommons.org/licenses/by-sa/4.0/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -737,14 +618,12 @@
               <li>
                 “Tipaza Beach” by Muhammad.Bassam —
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://commons.wikimedia.org/wiki/File:Tipaza_Beach.jpg"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Wikimedia Commons</a
                 >,
                 <a
-                  class="rounded-sm underline hover:text-inverse-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-inverse-primary"
                   href="https://creativecommons.org/licenses/by-sa/4.0/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -753,19 +632,19 @@
                 (cropped, resized).
               </li>
             </ul>
-            <p class="mt-gutter-md font-body text-body-sm text-inverse-on-surface/60">
+            <p class="credits__note">
               Photos are cropped, resized and colour-adjusted from the originals. Association logo and emblem ©
               Aapalej Timezrit.
             </p>
           </details>
 
-          <p class="font-body text-body-sm text-inverse-on-surface/70 border-t border-inverse-on-surface/15 pt-gutter-md">
+          <p class="footer__copyright">
             © 2026 Aapalej Timezrit — Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes.
           </p>
         </div>
       </footer>
     </div>
 
-    <script type="module" src="/src/js/main.js"></script>
+    <script src="js/main.js" defer></script>
   </body>
 </html>

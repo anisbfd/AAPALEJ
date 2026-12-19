@@ -4,128 +4,142 @@ Single-page website for **Aapalej Timezrit** (Association Algérienne de Plein A
 et Échanges de Jeunes) in Timezrit, Bouira: outdoor activities, creative leisure workshops
 and inter-wilaya youth exchanges.
 
-The site was reorganised from a single AI-generated `index.html` into a standard, buildable
-front-end project. The visual design and content are unchanged.
+The site is a **zero-dependency static website**: semantic HTML, one hand-written CSS file
+and one small classic JavaScript file. There is no framework, no npm install and no build
+step. Open `index.html` in a browser or use any static server / VS Code Live Server.
 
 ## Tech stack
 
-- [Vite 8](https://vite.dev/) — dev server and production build
-- [Tailwind CSS 4](https://tailwindcss.com/) via `@tailwindcss/vite` — no PostCSS config needed
-- Vanilla JavaScript ES modules — no framework
-- Google Fonts (Plus Jakarta Sans, Inter, JetBrains Mono, Material Symbols)
-
-## Requirements
-
-- Node.js `^20.19.0` or `>=22.12.0` (required by Vite 8)
-- npm
+- **HTML5** — `index.html`
+- **Plain CSS** — custom properties, Grid, Flexbox and media queries in `css/main.css`
+- **Classic JavaScript** — `js/main.js` loaded with `defer` (no modules, no bundler)
+- **Google Fonts** — Plus Jakarta Sans, Inter, JetBrains Mono and Material Symbols
 
 ## Getting started
 
-```bash
-npm install
-npm run dev      # start the dev server with live reload
-npm run build    # production build → dist/
-npm run preview  # serve the production build locally
-```
+No installation or build command is needed.
 
-| Script            | What it does                                        |
-| ----------------- | --------------------------------------------------- |
-| `npm run dev`     | Vite dev server with HMR at `http://localhost:5173` |
-| `npm run build`   | Optimised static site in `dist/`                    |
-| `npm run preview` | Serves `dist/` locally for a final check            |
+| Option                     | How                                                                      |
+| -------------------------- | ------------------------------------------------------------------------ |
+| Double-click               | Open `index.html` directly in your browser                               |
+| VS Code Live Server        | Right-click `index.html` → **Open with Live Server**                     |
+| Any static server          | From this folder: `python3 -m http.server 8000` → `http://localhost:8000` |
+
+All asset paths are relative (`css/…`, `js/…`, `images/…`, `favicon.png`), so the folder
+can be renamed, moved or hosted at a domain root or in a sub-folder without changes.
 
 ## Project structure
 
 ```
 .
-├── index.html                     # The page: semantic markup and content
-├── src/
-│   ├── css/
-│   │   └── main.css               # Tailwind import, design tokens, base styles, components
-│   └── js/
-│       ├── main.js                # Entry point (imports CSS, starts modules)
-│       └── modules/
-│           ├── activity-filter.js # Filter chips ↔ activity cards
-│           └── mobile-nav.js      # Accessible mobile menu disclosure
-├── public/                        # Copied verbatim to dist/ (referenced as /…)
-│   ├── favicon.png
-│   ├── apple-touch-icon.png
-│   └── images/                    # Photos (JPEG + WebP pairs), logo, social preview
-├── dist/                          # Build output (generated, git-ignored)
-├── CREDITS.md                     # Photo licenses and attribution
-├── vite.config.js
-├── package.json
+├── index.html                  # The page: semantic markup and all content
+├── css/
+│   └── main.css                # Design tokens, base styles, layout and components
+├── js/
+│   └── main.js                 # Activity filter + accessible mobile menu
+├── images/                     # Photos (JPEG + WebP pairs), logo, social preview
+├── favicon.png                 # Browser tab icon (64 × 64)
+├── apple-touch-icon.png        # iOS home-screen icon (180 × 180)
+├── CREDITS.md                  # Photo licenses and attribution
+├── README.md
 └── .editorconfig / .gitignore
 ```
 
 ## Editing content
 
-All copy lives in `index.html`. Each band is marked with a comment:
-header, hero, activities, exchanges, gallery, footer.
+All copy lives in `index.html`. Each band is marked with a comment: header, hero,
+activities, exchanges, field gallery, footer.
 
 ### Activities and filters
 
-- Each card has `class="activity-card"` and `data-category="outdoor|leisure|exchange"`.
-- Each filter chip has `data-filter="all|outdoor|leisure|exchange"` and `aria-pressed`.
-- Categories are matched by value, so adding a card or a chip only requires using the same
-  `data-category` / `data-filter` value. The live status message (“Showing X of Y
-  activities.”) updates automatically.
-- Calls to action such as **Reserve spot** / **Apply now** currently link to `#exchanges`
-  like the original page. Point them to a form, email or registration page when available.
+- Each card is `<article class="activity-card" data-category="outdoor">`.
+- Each filter chip is `<button class="chip-filter" data-filter="outdoor" aria-pressed="false" aria-controls="activity-grid">`.
+- Matching is by value: the labels **All activities**, **Outdoor & Plein Air**,
+  **Leisure & Culture** and **Youth Exchanges** map to `all`, `outdoor`, `leisure` and
+  `exchange`.
+- To add a card, copy an `<article>`, change `data-category` to one of the existing values
+  and edit its text and image. The counter (“Showing X of Y activities.”) and empty/hidden
+  states update automatically.
+- To add a new category: add a chip with the new `data-filter` value, give matching cards
+  `data-category="<value>"`, and add its tag/hover colors in `css/main.css`.
+- Calls to action such as **Reserve spot** / **Apply now** currently link to `#exchanges`.
+  Point them to a form, email address or registration page when available.
 
 ### Navigation
 
-- Desktop navigation lives in `<nav aria-label="Primary navigation">`.
-- Mobile navigation is a separate panel (`#mobile-menu`) — keep both link lists in sync.
+- Desktop links are in `<nav aria-label="Primary navigation">`.
+- Mobile links are in `#mobile-menu` — keep both lists in sync when adding a link.
 
 ### Styling
 
-- Design tokens are defined once in `src/css/main.css` inside `@theme` (colors, type
-  scale, spacing, radii, easing). Change a token there and every utility follows.
-- Repeated UI is extracted into component classes in `@layer components`: `.btn`,
-  `.btn-primary`, `.btn-secondary`, `.chip-filter`, `.nav-link`, `.footer-link`.
-- The selected filter chip is styled purely with CSS via
-  `.chip-filter[aria-pressed="true"]`; the JS only toggles `aria-pressed`.
-- Custom motion utilities `duration-state-change` / `duration-surface-enter` mirror the
-  original 120 ms / 220 ms tokens.
+- Design tokens (colors, fonts, radii, spacing, motion) are CSS custom properties at the
+  top of `css/main.css` inside `:root`. Change a token there and the whole page follows.
+- Repeated UI uses component classes: `.btn`, `.btn-primary`, `.btn-secondary`,
+  `.chip-filter`, `.nav-link`, `.footer-link`, `.activity-card`, `.pillar`,
+  `.schedule-item`, etc.
+- The selected filter chip is styled purely in CSS with
+  `.chip-filter[aria-pressed="true"]`; the script only changes `aria-pressed`.
+- Responsive breakpoints match the original design: `640px` (`sm`), `768px` (`md`),
+  `1024px` (`lg`). Mobile-first base styles; larger screens add overrides in
+  `@media (min-width: …)` blocks.
+- Icons use the Material Symbols font with `.material-symbols-outlined` plus a size class
+  (`.icon-16`, `.icon-18`, `.icon-24`; pillar icons are `.pillar__icon` at 22px).
+
+### JavaScript
+
+`js/main.js` is a single classic script (IIFE) with two small features:
+
+1. **Activity filter** — toggles `aria-pressed` on chips, sets `hidden` on non-matching
+   cards and writes a status message into `#filter-status`.
+2. **Mobile navigation** — toggles `#mobile-menu` and swaps the menu/close icon. It closes
+   when a link is clicked, on Escape (focus returns to the toggle) and when the viewport
+   grows to 768px or wider.
+
+No modules or inline scripts are used, so everything also works from a `file://` URL.
 
 ## Images
 
-Files in `public/images/` are served from `/images/…` and optimised by hand for the web.
+All image files live in `images/` and are referenced as `images/…`.
 
-| Purpose             | Files                                    | Size (px)  | Aspect |
-| ------------------- | ---------------------------------------- | ---------- | ------ |
-| Hero                | `hero-djurdjura.jpg` / `.webp`           | 1600 × 1000 | 16:10  |
-| Activity cards      | `activity-trekking.*`                    | 1200 × 900  | 4:3    |
-|                     | `activity-workshop.*`                    | 1200 × 900  | 4:3    |
-|                     | `activity-exchange.*`                    | 1200 × 900  | 4:3    |
-| Gallery (wide)      | `gallery-coast.*`                        | 1600 × 900  | 16:9   |
-| Gallery (narrow)    | `gallery-spring.*`                       | 1200 × 900  | 4:3    |
-| Social preview      | `og-image.jpg`                           | 1200 × 630  | 1.91:1 |
-| Brand mark          | `logo-emblem.png` (header/footer mark)   | 180 × 180   | 1:1    |
-| Full logo           | `logo.jpg`                               | 781 × 781   | 1:1    |
+| Purpose               | Files                                      | Size (px)   | Aspect |
+| --------------------- | ------------------------------------------ | ----------- | ------ |
+| Hero                  | `hero-djurdjura.jpg` / `.webp`             | 1600 × 1000 | 16:10  |
+| Activity cards        | `activity-trekking.jpg` / `.webp`          | 1200 × 900  | 4:3    |
+|                       | `activity-workshop.jpg` / `.webp`          | 1200 × 900  | 4:3    |
+|                       | `activity-exchange.jpg` / `.webp`          | 1200 × 900  | 4:3    |
+| Gallery (wide)        | `gallery-coast.jpg` / `.webp`              | 1600 × 900  | 16:9   |
+| Gallery (narrow)      | `gallery-spring.jpg` / `.webp`             | 1200 × 900  | 4:3    |
+| Social preview        | `og-image.jpg`                             | 1200 × 630  | 1.91:1 |
+| Header/footer emblem  | `logo-emblem.png`                          | 180 × 180   | 1:1    |
+| Full logo (unused)    | `logo.jpg`                                 | 781 × 781   | 1:1    |
 
-- Each photo is referenced through a `<picture>` element with a WebP `<source>` and a JPEG
-  fallback. Replace both files, keeping the same names, to swap a photo.
-- Below-the-fold images use `loading="lazy" decoding="async"`; the hero image is eager and
-  uses `fetchpriority="high"`. All images declare `width`/`height` to avoid layout shift.
-- `public/favicon.png` (64 px) and `public/apple-touch-icon.png` (180 px) are generated
-  from the logo emblem.
+- Each photo is referenced through a `<picture>` with a WebP `<source>` and a JPEG
+  fallback. To swap a photo, replace both files keeping the same names (or update the
+  `<source>`/`<img>` paths together).
+- Below-the-fold images use `loading="lazy" decoding="async"`; the hero image is eager
+  with `fetchpriority="high"`. Keep `width`/`height` attributes and matching aspect ratios
+  to avoid layout shift.
+- `favicon.png` (64 px) and `apple-touch-icon.png` (180 px) are in the project root.
 
 **Photo licensing:** current photos are free-licensed Wikimedia Commons placeholders
-(CC BY-SA). See [CREDITS.md](CREDITS.md). The attribution is also shown on the page under
+(CC BY-SA). See [CREDITS.md](CREDITS.md). The same attribution appears on the page under
 **Photo credits & licenses** in the footer. When real association photos are available,
-replace the files and update/remove that credits block and `CREDITS.md`.
+replace the files and update or remove that credits block and `CREDITS.md`.
 
 ## Deployment
 
-`npm run build` produces a fully static site in `dist/` that can be hosted anywhere
-(Netlify, Vercel, GitHub Pages, Cloudflare Pages, classic hosting).
+Upload the site files to any static host — GitHub Pages, Netlify, Vercel, Cloudflare Pages,
+cPanel or classic web hosting:
 
-- `vite.config.js` sets `base: './'`, so the build uses relative asset URLs and works from
-  a domain root or a sub-path (e.g. `username.github.io/repo-name/`) without changes.
-- Build command: `npm run build` · Publish directory: `dist`
-- No server-side routing or redirects are needed.
+```
+index.html   css/   js/   images/   favicon.png   apple-touch-icon.png
+```
+
+- No build command, publish directory or server-side routing/redirects are required.
+- Relative URLs mean the site works from a domain root or a sub-path such as
+  `username.github.io/repo-name/` without configuration.
+- On GitHub Pages: push the repository, then **Settings → Pages → Deploy from a branch**
+  (root folder). Netlify Drop: drag the project folder into the browser.
 
 ### Before going live checklist
 
@@ -138,16 +152,23 @@ replace the files and update/remove that credits block and `CREDITS.md`.
 
 ## Accessibility
 
-- Skip-to-content link as the first focusable element.
+- Skip-to-content link as the first focusable element; `main` receives focus on activation.
 - Landmarks: `header`, `nav` (primary + mobile), `main`, `footer`, with `aria-label`s.
 - Activity filters: `aria-pressed`, `aria-controls`, and a visually hidden `role="status"`
   region announcing how many activities are shown.
 - Mobile menu: `aria-expanded` / `aria-controls`, closes on link click, Escape (focus
   returns to the toggle) and when resizing to desktop.
-- Visible `:focus-visible` outlines on all interactive elements, descriptive `alt` text,
-  decorative icons hidden from assistive tech, and external links marked for new tabs.
+- Visible `:focus-visible` outlines on interactive elements, descriptive `alt` text,
+  decorative icons hidden from assistive technology, and external links marked for new
+  tabs.
 - Smooth scrolling is disabled for users who prefer reduced motion.
+
+## Browser support
+
+Current versions of Chrome, Edge, Firefox and Safari. The CSS uses modern features such as
+`aspect-ratio`, `:focus-visible` and `text-wrap: balance/pretty`; older browsers simply
+ignore the unsupported enhancements (for example text wrapping hints).
 
 ## Credits
 
-See [CREDITS.md](CREDITS.md) for photo, logo and font credits.
+See [CREDITS.md](CREDITS.md) for photo, logo, icon and font credits.
