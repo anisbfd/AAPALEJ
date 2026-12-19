@@ -1,0 +1,483 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aapalej Timezrit — Outdoor, Leisure &amp; Youth Exchanges</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="83b0600377127cb8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#972B19',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#B8432E',
+        'on-primary-container': '#FFE6E1',
+        'secondary': '#00696D',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#9DF0F4',
+        'on-secondary-container': '#037074',
+        'tertiary': '#A50042',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D20056',
+        'on-tertiary-container': '#FFE5E8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F3FBF6',
+        'on-background': '#161D1A',
+        'surface': '#F3FBF6',
+        'surface-dim': '#D4DCD7',
+        'surface-bright': '#F3FBF6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EEF6F0',
+        'surface-container': '#E8F0EA',
+        'surface-container-high': '#E2EAE5',
+        'surface-container-highest': '#DCE4DF',
+        'on-surface': '#161D1A',
+        'surface-variant': '#FCDBD5',
+        'on-surface-variant': '#58413D',
+        'outline': '#8B716C',
+        'outline-variant': '#DFBFB9',
+        'inverse-surface': '#2A322F',
+        'inverse-on-surface': '#EBF3ED',
+        'inverse-primary': '#FFB4A5',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Compact Top Bar -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#activities" class="font-headline text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Activities</a>
+          <a href="#exchanges" class="font-headline text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Youth exchanges</a>
+          <a href="#field-notes" class="font-headline text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Field gallery</a>
+          <a href="#about" class="font-headline text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#activities" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded bg-primary text-on-primary font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Join an outing</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Editorial Hero Band -->
+      <section class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-12 lg:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant">
+              <span class="material-symbols-outlined text-[16px] text-secondary" aria-hidden="true">explore</span>
+              <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">TIMEZRIT • BOUIRA / KABYLIA</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">Outdoors, leisure, and youth exchanges in Timezrit.</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes. Every weekend we head into the trails, run creative community workshops, and host inter-wilaya camps for young people.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#activities" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">hiking</span>
+                <span data-design-text-token="label-lg">Explore activities</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#exchanges" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">View exchange calendar</span>
+              </a>
+            </div>
+
+            <!-- Compact Key Metrics Strip -->
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-lg border-t border-outline-variant">
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">28+</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Annual outings</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-md text-secondary tabular-nums" data-design-text-token="headline-md">14</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Partner wilayas</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">320</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Active youth</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded border border-outline-variant bg-surface-container-lowest p-gutter-sm">
+              <div class="rounded-sm overflow-hidden aspect-[16/10] bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAX1AeLtkILJgm2zjKeL2ZuhezZ79ORrs1AHha6_EHyjTuykILVdXY7o0c06dYCQCocb2iohDdYaJAKOXEHkMS6HVV2rHh3w3EkezuTZWCKpngnkqKX2St_s11C6a0rYxP2eFsgSfmM88TsL4h4jm-SqQFEsdF6nozlhHdA5oGdpLhaBX9Lo6qPZBsS93wdi8BJto_iIxA8OOZGD3hzparcsT1OiTNhWmBcO4mBcuNL6Cd0-u6rqRWotOMrL0M" alt="Aapalej Timezrit youth setting up camp on a mountain ridge at sunrise" class="w-full h-full object-cover" data-stitch-original-src="8c58a1748bf7e25c===../../images/hero_timezrit_camp.jpg">
+              </div>
+              <div class="px-gutter-sm pt-gutter-md pb-gutter-xs flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">SPRING BIVOUAC • AKFADOU RIDGE</span>
+                <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">1,340 M ALT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Activity Explorer Band (Filterable Spotlight Cards) -->
+      <section id="activities" class="bg-surface-container-low border-y border-outline-variant py-12 lg:py-section">
+        <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-xl">
+              <span class="font-label text-label-md text-primary" data-design-text-token="label-md">PROGRAM 2026</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Explore association activities</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Filter by track to find upcoming mountain hikes, creative leisure workshops, and regional youth exchanges.</p>
+            </div>
+
+            <!-- Interactive Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter activities by category">
+              <!-- COMPONENT: chip-filter-selected -->
+              <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-filter="all" type="button" aria-pressed="true" class="activity-filter inline-flex items-center px-gutter-md py-2 rounded-full border border-primary bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-md">All activities</span>
+              </button>
+
+              <!-- COMPONENT: chip-action -->
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="outdoor" type="button" aria-pressed="false" class="activity-filter inline-flex items-center px-gutter-md py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-md">Outdoor &amp; Plein Air</span>
+              </button>
+
+              <!-- COMPONENT: chip-action -->
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="leisure" type="button" aria-pressed="false" class="activity-filter inline-flex items-center px-gutter-md py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-md">Leisure &amp; Culture</span>
+              </button>
+
+              <!-- COMPONENT: chip-action -->
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="exchange" type="button" aria-pressed="false" class="activity-filter inline-flex items-center px-gutter-md py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-md">Youth Exchanges</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Activity Spotlight Cards Grid -->
+          <div id="activity-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Card 1: Outdoor -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="outdoor" class="activity-card h-full flex flex-col justify-between rounded border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-secondary">
+              <div class="flex flex-col">
+                <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjp10V9q0I7HEE_T1N9YAytielX3glxNA4E1gyy7DPd-k5kh45UEVZKpEDSnBNCHN4HvW8IsGrcqy-vto7T_P7Ay-ayNr5J449tB0KV615N-SWFfnPZRVyILIv8KUfS_CQsTtRM4UciUva6XYuK9JyATQBBLuzYY1azUa2ayR-pgES4fWMNIhYlMriNVP-dX06xbnd4dHw0-5fCOJ3151os4o7Ias5f4yQLzTxU7zpsfxoUFoz3oENF7Hrb_4Hud9L" alt="Young hikers trekking along a pine ridge in Kabylia" class="w-full h-full object-cover" data-stitch-original-src="283a7ef72493a456===../../images/activity_mountain_hike.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">OUTDOOR • TREKKING</span>
+                    <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">14 KM</span>
+                  </div>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Djurdjura Ridge Expedition</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Guided mountain hike, map reading, and leave-no-trace bivouac orientation for youth aged 16–26.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-outline-variant flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">24 APR 2026 • 18/25 SPOTS</span>
+                <a href="#exchanges" class="font-headline text-label-lg text-primary hover:underline" data-design-text-token="label-lg">Reserve spot</a>
+              </footer>
+            </article>
+
+            <!-- Card 2: Leisure & Culture -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="leisure" class="activity-card h-full flex flex-col justify-between rounded border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary">
+              <div class="flex flex-col">
+                <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXPBfoXwiTVAVsZw3WFKIMHAnObSxChl1xRgfpeBfPC_gcsqCnQJG7jLCmNKAxiInKEOfhkdOZ4y6ZOUO4k80VMp-vLskiQyqJ-hMwfUhyXPh7eQoIZ-Qmegj1yvTqAMRl5-JsWjx0LEH03j_JxjYHTJKm_Sfs4iVRRy0JP12akm7o1WGUzedGuIJxgdEHzYJ8gboEvtfp5J4wmXEbravn7sOobGMksjdcWldENTgQR4USTp-_YvffbJtEun9qHakZkw" alt="Young participants sketching and collaborating outdoors under olive trees" class="w-full h-full object-cover" data-stitch-original-src="6df1d6d40bf31fe6===../../images/activity_youth_exchange.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">LEISURE • WORKSHOP</span>
+                    <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">1 DAY</span>
+                  </div>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Olive Grove Sketch &amp; Photo Lab</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Outdoor field photography, nature journaling, and acoustic music circle in the Timezrit valley.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-outline-variant flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">02 MAY 2026 • OPEN</span>
+                <a href="#exchanges" class="font-headline text-label-lg text-primary hover:underline" data-design-text-token="label-lg">Join workshop</a>
+              </footer>
+            </article>
+
+            <!-- Card 3: Youth Exchange -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="exchange" class="activity-card h-full flex flex-col justify-between rounded border border-outline-variant bg-surface-container-lowest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-tertiary">
+              <div class="flex flex-col">
+                <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfeG5qaTbY7hg4aP93Otk_-ctmXO9ptw1xo2YPcT9LPQQaxPj8FSIO3vHJFKugfZ7v0rE2hIPJYIjVbVzSawllUsxYNNxR0uikjy2PRfcyHMpzyNSyKTpllgVWOqgbxtmoh_cv1mj_TzU6D3_kMVHm0oAz3eS-IVVW51LQOgZPlXiACmx-Tqafg4iPfBD5NicvhTbn14h2mpA7DDzb5L-0p2XV1JnrtcX7aRFIBt0jXNFY-E-20hkC6H282FMRRMs" alt="Youth volunteers gathered on a sunlit Mediterranean cove in Algeria" class="w-full h-full object-cover" data-stitch-original-src="80024cb2f8382def===../../images/activity_coastal_camp.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-tertiary" data-design-text-token="label-sm">YOUTH EXCHANGE</span>
+                    <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">4 DAYS</span>
+                  </div>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Timezrit × Tipaza Coastal Camp</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Inter-wilaya youth exchange combining coastal heritage walks, theater games, and beach stewardship.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-outline-variant flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">15–18 MAY 2026 • 6 SPOTS LEFT</span>
+                <a href="#exchanges" class="font-headline text-label-lg text-primary hover:underline" data-design-text-token="label-lg">Apply now</a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Magazine Band: Youth Exchange Timeline & Association Pillars -->
+      <section id="exchanges" class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-12 lg:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Narrow Column: Mission & Pillars -->
+          <div id="about" class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">EXCHANGE CALENDAR</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Connecting Timezrit youth across Algeria</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">As part of the national network of plein air and youth leisure associations, Aapalej Timezrit organizes seasonal exchanges with partner clubs from Boumerdès to Timimoun.</p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <div class="p-gutter-md rounded border border-outline-variant bg-surface-container-lowest flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-[22px] text-secondary shrink-0 mt-0.5" aria-hidden="true">camping</span>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Plein Air &amp; Eco-Trekking</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Safe, volunteer-led hikes, mountain camps, and environmental conservation days.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded border border-outline-variant bg-surface-container-lowest flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-[22px] text-primary shrink-0 mt-0.5" aria-hidden="true">palette</span>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Creative Leisure</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Weekend photography, theater, board-game clubs, and youth leadership ateliers.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Wide Column: Upcoming Exchange Timeline -->
+          <div class="lg:col-span-7 rounded border border-outline-variant bg-surface-container-lowest p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md pb-gutter-md border-b border-outline-variant">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">2026 Season Schedule</h3>
+              <span class="font-label text-label-sm text-tertiary px-2.5 py-1 rounded-full bg-surface-variant" data-design-text-token="label-sm">REGISTRATIONS OPEN</span>
+            </div>
+
+            <div class="flex flex-col divide-y divide-outline-variant">
+              <div class="py-gutter-md first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-secondary tabular-nums" data-design-text-token="label-md">24 APR 2026</span>
+                  <h4 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Djurdjura Spring Ridge Trek</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Departure from Timezrit Youth House at 06:30</p>
+                </div>
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">18 / 25 SPOTS</span>
+              </div>
+
+              <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-tertiary tabular-nums" data-design-text-token="label-md">15–18 MAY 2026</span>
+                  <h4 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Inter-Wilaya Exchange: Tipaza Coast</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Hosted with LAPALEJ Tipaza • Accommodation &amp; meals included</p>
+                </div>
+                <span class="font-label text-label-sm text-tertiary tabular-nums shrink-0" data-design-text-token="label-sm">6 SPOTS LEFT</span>
+              </div>
+
+              <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">06 JUN 2026</span>
+                  <h4 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">World Environment Day Trail Cleanup</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Open community action across Timezrit forest paths</p>
+                </div>
+                <span class="font-label text-label-sm text-secondary shrink-0" data-design-text-token="label-sm">OPEN TO ALL</span>
+              </div>
+
+              <div class="py-gutter-md last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-secondary tabular-nums" data-design-text-token="label-md">10–19 JUL 2026</span>
+                  <h4 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">National Summer Youth Camp</h4>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Annual ten-day outdoor leadership &amp; cultural exchange</p>
+                </div>
+                <span class="font-label text-label-sm text-on-surface-variant shrink-0" data-design-text-token="label-sm">EARLY LIST</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Field Gallery & Community Band -->
+      <section id="field-notes" class="bg-surface-container border-t border-outline-variant py-12 lg:py-section">
+        <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-primary" data-design-text-token="label-md">FROM THE FIELD</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Moments from recent outings</h2>
+            </div>
+            <a href="https://www.facebook.com/lapalej.timezrit/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-headline text-label-lg transition-colors duration-state-change hover:border-primary hover:text-primary self-start">
+              <span data-design-text-token="label-lg">Follow on Facebook</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+            <div class="md:col-span-7 rounded border border-outline-variant bg-surface-container-lowest p-gutter-sm">
+              <div class="aspect-[16/9] rounded-sm overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAX1AeLtkILJgm2zjKeL2ZuhezZ79ORrs1AHha6_EHyjTuykILVdXY7o0c06dYCQCocb2iohDdYaJAKOXEHkMS6HVV2rHh3w3EkezuTZWCKpngnkqKX2St_s11C6a0rYxP2eFsgSfmM88TsL4h4jm-SqQFEsdF6nozlhHdA5oGdpLhaBX9Lo6qPZBsS93wdi8BJto_iIxA8OOZGD3hzparcsT1OiTNhWmBcO4mBcuNL6Cd0-u6rqRWotOMrL0M" alt="Sunrise tent camp overlooking the Kabylia valley" class="w-full h-full object-cover" data-stitch-original-src="8c58a1748bf7e25c===../../images/hero_timezrit_camp.jpg">
+              </div>
+            </div>
+            <div class="md:col-span-5 rounded border border-outline-variant bg-surface-container-lowest p-gutter-sm">
+              <div class="aspect-[4/3] md:h-full rounded-sm overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXPBfoXwiTVAVsZw3WFKIMHAnObSxChl1xRgfpeBfPC_gcsqCnQJG7jLCmNKAxiInKEOfhkdOZ4y6ZOUO4k80VMp-vLskiQyqJ-hMwfUhyXPh7eQoIZ-Qmegj1yvTqAMRl5-JsWjx0LEH03j_JxjYHTJKm_Sfs4iVRRy0JP12akm7o1WGUzedGuIJxgdEHzYJ8gboEvtfp5J4wmXEbravn7sOobGMksjdcWldENTgQR4USTp-_YvffbJtEun9qHakZkw" alt="Youth exchange workshop under olive trees" class="w-full h-full object-cover" data-stitch-original-src="6df1d6d40bf31fe6===../../images/activity_youth_exchange.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded overflow-hidden border border-outline-variant shrink-0">
+            <img src="../../uploads/493889793_122204568254161978_1851080542433439164-a6ad4e.jpg" alt="Aapalej Timezrit logo" class="w-full h-full object-cover">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-inverse-on-surface" data-design-text-token="title-lg">Aapalej Timezrit</span>
+            <span class="font-body text-body-sm text-inverse-on-surface opacity-80" data-design-text-token="body-sm">Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#activities" class="font-body text-body-sm text-inverse-on-surface hover:underline" data-design-text-token="body-sm">Activities</a>
+          <a href="#exchanges" class="font-body text-body-sm text-inverse-on-surface hover:underline" data-design-text-token="body-sm">Exchanges</a>
+          <a href="https://www.facebook.com/lapalej.timezrit/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-inverse-primary hover:underline" data-design-text-token="body-sm">Facebook Page</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.activity-filter');
+      const cards = document.querySelectorAll('.activity-card');
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          buttons.forEach((b) => {
+            const isSelected = b === btn;
+            b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              b.classList.remove('border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+              b.classList.add('border-primary', 'bg-primary', 'text-on-primary');
+            } else {
+              b.classList.remove('border-primary', 'bg-primary', 'text-on-primary');
+              b.classList.add('border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+            }
+          });
+
+          cards.forEach((card) => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
