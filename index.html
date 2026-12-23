@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aapalej Timezrit — Outdoor, Leisure &amp; Youth Exchanges</title>
+    <title data-i18n="meta.title">Aapalej Timezrit — Outdoor, Leisure &amp; Youth Exchanges</title>
 
     <meta
       name="description"
-      content="Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes in Timezrit, Bouira. Weekend mountain hikes, creative workshops and inter-wilaya youth exchanges across Algeria."
+      content="Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes in Timezrit, Boumerdès. Weekend mountain hikes, creative workshops and inter-wilaya youth exchanges across Algeria."
+      data-i18n-attr="content:meta.description"
     />
     <meta name="author" content="Aapalej Timezrit" />
     <meta name="theme-color" content="#972b19" />
@@ -18,19 +19,29 @@
     <!-- Open Graph / social sharing -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Aapalej Timezrit" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="Aapalej Timezrit — Outdoor, Leisure &amp; Youth Exchanges" />
+    <meta property="og:locale" content="en_US" data-i18n-attr="content:meta.locale" />
+    <meta
+      property="og:title"
+      content="Aapalej Timezrit — Outdoor, Leisure &amp; Youth Exchanges"
+      data-i18n-attr="content:meta.title"
+    />
     <meta
       property="og:description"
-      content="Weekend mountain hikes, creative workshops and inter-wilaya youth exchanges in Timezrit, Bouira."
+      content="Weekend mountain hikes, creative workshops and inter-wilaya youth exchanges in Timezrit, Boumerdès."
+      data-i18n-attr="content:meta.socialDescription"
     />
     <!-- TODO: use an absolute URL (https://your-domain.example/images/og-image.jpg) once the domain is live -->
     <meta property="og:image" content="images/og-image.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Aapalej Timezrit — Outdoor, Leisure &amp; Youth Exchanges" />
+    <meta
+      name="twitter:title"
+      content="Aapalej Timezrit — Outdoor, Leisure &amp; Youth Exchanges"
+      data-i18n-attr="content:meta.title"
+    />
     <meta
       name="twitter:description"
-      content="Weekend mountain hikes, creative workshops and inter-wilaya youth exchanges in Timezrit, Bouira."
+      content="Weekend mountain hikes, creative workshops and inter-wilaya youth exchanges in Timezrit, Boumerdès."
+      data-i18n-attr="content:meta.socialDescription"
     />
     <meta name="twitter:image" content="images/og-image.jpg" />
 
@@ -41,7 +52,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Cairo:wght@400;500;600;700;800&amp;display=swap"
       rel="stylesheet"
     />
     <link
@@ -53,7 +64,7 @@
   </head>
 
   <body>
-    <a href="#top" class="skip-link">Skip to main content</a>
+    <a href="#top" class="skip-link" data-i18n="common.skip">Skip to main content</a>
 
     <div class="page">
       <!-- ==================================================================
@@ -61,23 +72,27 @@
            ================================================================== -->
       <header class="site-header">
         <div class="container header-bar">
-          <a href="#top" class="brand" aria-label="Aapalej Timezrit — back to top">
+          <a href="#top" class="brand" aria-label="Aapalej Timezrit — back to top" data-i18n-attr="aria-label:brand.home">
             <img src="images/logo-emblem.png" alt="" width="40" height="40" class="brand__logo" />
-            <span class="brand__text">
-              <span class="brand__name">Aapalej Timezrit</span>
-              <span class="brand__tagline">PLEIN AIR • LOISIRS • ÉCHANGES</span>
-            </span>
+            <span class="brand__name">Aapalej Timezrit</span>
           </a>
 
-          <nav aria-label="Primary navigation" class="primary-nav">
-            <a href="#activities" class="nav-link">Activities</a>
-            <a href="#exchanges" class="nav-link">Youth exchanges</a>
-            <a href="#field-notes" class="nav-link">Field gallery</a>
-            <a href="#about" class="nav-link">About</a>
+          <nav aria-label="Primary navigation" class="primary-nav" data-i18n-attr="aria-label:nav.primaryLabel">
+            <a href="index.html" class="nav-link" aria-current="page" data-i18n="nav.home">Home</a>
+            <a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+            <a href="join.html" class="nav-link" data-i18n="nav.join">Join us</a>
           </nav>
 
           <div class="header-actions">
-            <a href="#activities" class="btn btn-primary header-cta">Join an outing</a>
+            <button
+              type="button"
+              class="lang-switch"
+              aria-label="Switch to Arabic"
+              title="Switch to Arabic"
+              data-lang-switch
+            >
+              <span class="lang-switch__label" data-lang-switch-label lang="ar" dir="rtl">العربية</span>
+            </button>
 
             <button
               type="button"
@@ -94,13 +109,18 @@
         </div>
 
         <!-- Mobile navigation panel -->
-        <nav id="mobile-menu" aria-label="Mobile navigation" class="mobile-nav" data-mobile-nav-menu hidden>
+        <nav
+          id="mobile-menu"
+          aria-label="Mobile navigation"
+          class="mobile-nav"
+          data-mobile-nav-menu
+          data-i18n-attr="aria-label:nav.mobileLabel"
+          hidden
+        >
           <div class="mobile-nav__inner">
-            <a href="#activities" class="mobile-nav__link">Activities</a>
-            <a href="#exchanges" class="mobile-nav__link">Youth exchanges</a>
-            <a href="#field-notes" class="mobile-nav__link">Field gallery</a>
-            <a href="#about" class="mobile-nav__link">About</a>
-            <a href="#activities" class="btn btn-primary mobile-nav__cta">Join an outing</a>
+            <a href="index.html" class="mobile-nav__link" aria-current="page" data-i18n="nav.home">Home</a>
+            <a href="gallery.html" class="mobile-nav__link" data-i18n="nav.gallery">Gallery</a>
+            <a href="join.html" class="mobile-nav__link" data-i18n="nav.join">Join us</a>
           </div>
         </nav>
       </header>
@@ -113,39 +133,35 @@
           <div class="container section-pad">
             <div class="hero-grid">
               <div class="hero-copy">
-                <div class="hero-badge">
-                  <span class="material-symbols-outlined icon-16" aria-hidden="true">explore</span>
-                  <span>TIMEZRIT • BOUIRA / KABYLIA</span>
-                </div>
 
-                <h1 class="hero-title">Outdoors, leisure, and youth exchanges in Timezrit.</h1>
+                <h1 class="hero-title" data-i18n="hero.title">AAPALEJ - Timezrit.</h1>
 
-                <p class="hero-lead">
-                  Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes. Every weekend we head into
-                  the trails, run creative community workshops, and host inter-wilaya camps for young people.
+                <p class="hero-lead" data-i18n="hero.lead">
+                  Algerian Association for Outdoor Activities, Recreation, and Youth Exchanges.
+                  A youth association dedicated to organizing exploratory tourist trips, recreational activities, youth exchanges, and child welfare programs.
                 </p>
 
                 <div class="hero-actions">
-                  <a href="#activities" class="btn btn-primary">
-                    <span class="material-symbols-outlined icon-18" aria-hidden="true">hiking</span>
-                    <span>Explore activities</span>
+                  <a href="join.html" class="btn btn-primary">
+                    <span class="material-symbols-outlined icon-18" aria-hidden="true">group_add</span>
+                    <span data-i18n="hero.join">Join us</span>
                   </a>
-                  <a href="#exchanges" class="btn btn-secondary">View exchange calendar</a>
+                  <a href="#activities" class="btn btn-secondary" data-i18n="hero.explore">Explore activities</a>
                 </div>
 
                 <!-- Key metrics -->
                 <div class="metrics">
                   <div class="metric">
                     <span class="metric__value">28+</span>
-                    <span class="metric__label">Annual outings</span>
+                    <span class="metric__label" data-i18n="hero.metrics.outings">Annual outings</span>
                   </div>
                   <div class="metric">
                     <span class="metric__value tone-secondary">14</span>
-                    <span class="metric__label">Partner wilayas</span>
+                    <span class="metric__label" data-i18n="hero.metrics.wilayas">Partner wilayas</span>
                   </div>
                   <div class="metric">
                     <span class="metric__value tone-primary">320</span>
-                    <span class="metric__label">Active youth</span>
+                    <span class="metric__label" data-i18n="hero.metrics.youth">Active youth</span>
                   </div>
                 </div>
               </div>
@@ -157,17 +173,18 @@
                       class="photo-stack__card"
                       data-photo-card
                       data-stack-position="0"
-                      data-caption="SPRING • DJURDJURA MOUNTAINS"
-                      data-place="KABYLIA, ALGERIA"
-                      data-description="A Kabyle village perched on a green ridge in the Djurdjura mountains."
+                      data-caption-key="hero.photo1.caption"
+                      data-place-key="hero.photo1.place"
+                      data-description-key="hero.photo1.description"
                     >
                       <picture>
-                        <source srcset="images/hero-djurdjura.webp" type="image/webp" />
+                        <source srcset="images/hero/hero-01.webp" type="image/webp" />
                         <img
-                          src="images/hero-djurdjura.jpg"
-                          alt="A Kabyle village perched on a green ridge in the Djurdjura mountains of Kabylia"
-                          width="1600"
-                          height="1000"
+                          src="images/hero/hero-01.jpg"
+                          alt="Volunteer in an orange association vest holding a child by fishing boats"
+                          data-i18n-attr="alt:hero.photo1.alt"
+                          width="1200"
+                          height="675"
                           fetchpriority="high"
                           decoding="async"
                         />
@@ -178,18 +195,20 @@
                       class="photo-stack__card"
                       data-photo-card
                       data-stack-position="1"
-                      data-caption="WILDFLOWERS • DJURDJURA NATIONAL PARK"
-                      data-place="BOUIRA, ALGERIA"
-                      data-description="Wildflowers blooming on the green slopes of Djurdjura National Park."
+                      data-caption-key="hero.photo2.caption"
+                      data-place-key="hero.photo2.place"
+                      data-description-key="hero.photo2.description"
                       aria-hidden="true"
                     >
                       <picture>
-                        <source srcset="images/gallery-spring.webp" type="image/webp" />
+                        <source srcset="images/hero/hero-02.webp" type="image/webp" />
                         <img
-                          src="images/gallery-spring.jpg"
-                          alt="Wildflowers blooming on the green slopes of Djurdjura National Park"
+                          src="images/hero/hero-02.jpg"
+                          alt="A smiling boy on stage in front of a crowd at the Timezrit Festival 2026"
+                          data-i18n-attr="alt:hero.photo2.alt"
                           width="1200"
                           height="900"
+                          loading="lazy"
                           decoding="async"
                         />
                       </picture>
@@ -199,18 +218,20 @@
                       class="photo-stack__card"
                       data-photo-card
                       data-stack-position="2"
-                      data-caption="TREKKING • DJURDJURA NATIONAL PARK"
-                      data-place="BOUIRA, ALGERIA"
-                      data-description="A mountain trail through Djurdjura National Park near Bouira."
+                      data-caption-key="hero.photo3.caption"
+                      data-place-key="hero.photo3.place"
+                      data-description-key="hero.photo3.description"
                       aria-hidden="true"
                     >
                       <picture>
-                        <source srcset="images/activity-trekking.webp" type="image/webp" />
+                        <source srcset="images/hero/hero-03.webp" type="image/webp" />
                         <img
-                          src="images/activity-trekking.jpg"
-                          alt="A mountain trail through Djurdjura National Park near Bouira"
+                          src="images/hero/hero-03.jpg"
+                          alt="Tents and palm groves at the African Youth Exchange Camp in the desert"
+                          data-i18n-attr="alt:hero.photo3.alt"
                           width="1200"
                           height="900"
+                          loading="lazy"
                           decoding="async"
                         />
                       </picture>
@@ -220,18 +241,66 @@
                       class="photo-stack__card"
                       data-photo-card
                       data-stack-position="3"
-                      data-caption="COASTAL CAMP • TIPAZA"
-                      data-place="TIPAZA, ALGERIA"
-                      data-description="Turquoise sea and a sandy beach on the Tipaza coast."
+                      data-caption-key="hero.photo4.caption"
+                      data-place-key="hero.photo4.place"
+                      data-description-key="hero.photo4.description"
                       aria-hidden="true"
                     >
                       <picture>
-                        <source srcset="images/gallery-coast.webp" type="image/webp" />
+                        <source srcset="images/hero/hero-04.webp" type="image/webp" />
                         <img
-                          src="images/gallery-coast.jpg"
-                          alt="Turquoise sea and a sandy beach on the Tipaza coast"
-                          width="1600"
+                          src="images/hero/hero-04.jpg"
+                          alt="Group of volunteers in orange vests holding shovels after a tree planting day"
+                          data-i18n-attr="alt:hero.photo4.alt"
+                          width="1200"
                           height="900"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </picture>
+                    </span>
+
+                    <span
+                      class="photo-stack__card"
+                      data-photo-card
+                      data-stack-position="4"
+                      data-caption-key="hero.photo5.caption"
+                      data-place-key="hero.photo5.place"
+                      data-description-key="hero.photo5.description"
+                      aria-hidden="true"
+                    >
+                      <picture>
+                        <source srcset="images/hero/hero-05.webp" type="image/webp" />
+                        <img
+                          src="images/hero/hero-05.jpg"
+                          alt="Youth picnicking on a lawn near the Great Mosque of Algiers at sunset"
+                          data-i18n-attr="alt:hero.photo5.alt"
+                          width="1200"
+                          height="900"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </picture>
+                    </span>
+
+                    <span
+                      class="photo-stack__card"
+                      data-photo-card
+                      data-stack-position="5"
+                      data-caption-key="hero.photo6.caption"
+                      data-place-key="hero.photo6.place"
+                      data-description-key="hero.photo6.description"
+                      aria-hidden="true"
+                    >
+                      <picture>
+                        <source srcset="images/hero/hero-06.webp" type="image/webp" />
+                        <img
+                          src="images/hero/hero-06.jpg"
+                          alt="Children and volunteers sharing a picnic on a red-checkered blanket under the trees"
+                          data-i18n-attr="alt:hero.photo6.alt"
+                          width="1160"
+                          height="960"
+                          loading="lazy"
                           decoding="async"
                         />
                       </picture>
@@ -239,7 +308,7 @@
                   </div>
 
                   <span class="photo-stack__hint" aria-hidden="true">
-                    <span class="photo-stack__count" data-photo-count>1 / 4</span>
+                    <span class="photo-stack__count" data-photo-count dir="ltr">1 / 6</span>
                     <span class="material-symbols-outlined" aria-hidden="true">autorenew</span>
                   </span>
 
@@ -253,12 +322,17 @@
                 </div>
 
                 <figcaption class="hero-caption">
-                  <span class="hero-caption__label" data-photo-label>SPRING • DJURDJURA MOUNTAINS</span>
-                  <span class="hero-caption__place" data-photo-place>KABYLIA, ALGERIA</span>
+                  <span class="hero-caption__label" data-photo-label data-i18n="hero.photo1.caption"
+                    >FIELD VISIT • FISHING HARBOUR</span
+                  >
+                  <span class="hero-caption__place" data-photo-place data-i18n="hero.photo1.place"
+                    >ALGERIA</span
+                  >
                 </figcaption>
 
                 <p class="sr-only" id="hero-photo-status" role="status">
-                  Photo 1 of 4: A Kabyle village perched on a green ridge in the Djurdjura mountains.
+                  Photo 1 of 6: A volunteer in the association vest carrying a child while visiting fishing
+                  boats at the harbour.
                 </p>
               </figure>
             </div>
@@ -272,22 +346,27 @@
           <div class="container section-pad stack-xl">
             <div class="section-head">
               <div class="section-head__copy">
-                <span class="overline tone-primary">PROGRAM 2026</span>
-                <h2 class="section-title">Explore association activities</h2>
-                <p class="section-text">
-                  Filter by track to find upcoming mountain hikes, creative leisure workshops, and regional
-                  youth exchanges.
+                <h2 class="section-title"></h2>
+                <p class="section-text" data-i18n="activities.intro">
+                  Filter by track to explore outings and activities from Aapalej Timezrit: nature trips, tree
+                  planting, festivals, camps and youth exchanges.
                 </p>
               </div>
 
               <!-- Filter chips (selected state is driven by aria-pressed in CSS) -->
-              <div class="filter-group" role="group" aria-label="Filter activities by category">
+              <div
+                class="filter-group"
+                role="group"
+                aria-label="Filter activities by category"
+                data-i18n-attr="aria-label:activities.filterLabel"
+              >
                 <button
                   type="button"
                   class="chip-filter"
                   data-filter="all"
                   aria-pressed="true"
                   aria-controls="activity-grid"
+                  data-i18n="activities.filter.all"
                 >
                   All activities
                 </button>
@@ -297,6 +376,7 @@
                   data-filter="outdoor"
                   aria-pressed="false"
                   aria-controls="activity-grid"
+                  data-i18n="activities.filter.outdoor"
                 >
                   Outdoor &amp; Plein Air
                 </button>
@@ -306,6 +386,7 @@
                   data-filter="leisure"
                   aria-pressed="false"
                   aria-controls="activity-grid"
+                  data-i18n="activities.filter.leisure"
                 >
                   Leisure &amp; Culture
                 </button>
@@ -315,6 +396,7 @@
                   data-filter="exchange"
                   aria-pressed="false"
                   aria-controls="activity-grid"
+                  data-i18n="activities.filter.exchange"
                 >
                   Youth Exchanges
                 </button>
@@ -325,49 +407,16 @@
 
             <!-- Activity cards -->
             <div id="activity-grid" class="activity-grid">
-              <!-- Card: Outdoor -->
-              <article class="activity-card" data-category="outdoor">
-                <div class="activity-card__body">
-                  <div class="activity-media">
-                    <picture>
-                      <source srcset="images/activity-trekking.webp" type="image/webp" />
-                      <img
-                        src="images/activity-trekking.jpg"
-                        alt="Green mountain slopes and a distant valley in Djurdjura National Park, Bouira"
-                        width="1200"
-                        height="900"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </picture>
-                  </div>
-                  <div class="activity-card__content">
-                    <div class="activity-card__meta">
-                      <span class="activity-card__tag">OUTDOOR • TREKKING</span>
-                      <span class="activity-card__meta-value">14 KM</span>
-                    </div>
-                    <h3 class="activity-card__title">Djurdjura Ridge Expedition</h3>
-                    <p class="activity-card__description">
-                      Guided mountain hike, map reading, and leave-no-trace bivouac orientation for youth aged
-                      16–26.
-                    </p>
-                  </div>
-                </div>
-                <footer class="activity-card__footer">
-                  <span class="activity-card__meta-value">24 APR 2026 • 18/25 SPOTS</span>
-                  <a href="#exchanges" class="text-link">Reserve spot</a>
-                </footer>
-              </article>
-
-              <!-- Card: Leisure & Culture -->
+              <!-- Card: Timezrit Festival 2026 -->
               <article class="activity-card" data-category="leisure">
                 <div class="activity-card__body">
                   <div class="activity-media">
                     <picture>
-                      <source srcset="images/activity-workshop.webp" type="image/webp" />
+                      <source srcset="images/activities/festival.webp" type="image/webp" />
                       <img
-                        src="images/activity-workshop.jpg"
-                        alt="An olive grove in bloom with wildflowers in the Redjas countryside, Algeria"
+                        src="images/activities/festival.jpg"
+                        alt="Children and volunteers gathered with a costume mascot at the Timezrit Festival 2026"
+                        data-i18n-attr="alt:activity.1.alt"
                         width="1200"
                         height="900"
                         loading="lazy"
@@ -377,31 +426,39 @@
                   </div>
                   <div class="activity-card__content">
                     <div class="activity-card__meta">
-                      <span class="activity-card__tag">LEISURE • WORKSHOP</span>
-                      <span class="activity-card__meta-value">1 DAY</span>
+                      <span class="activity-card__tag" data-i18n="activity.1.tag">LEISURE • FESTIVAL</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.1.meta">TIMEZRIT</span>
                     </div>
-                    <h3 class="activity-card__title">Olive Grove Sketch &amp; Photo Lab</h3>
-                    <p class="activity-card__description">
-                      Outdoor field photography, nature journaling, and acoustic music circle in the Timezrit
-                      valley.
+                    <h3 class="activity-card__title" data-i18n="activity.1.title">Timezrit Festival 2026</h3>
+                    <p class="activity-card__description" data-i18n="activity.1.description">
+                      A community festival bringing together children and families for stage shows, drawing
+                      tables, games and a costume mascot.
                     </p>
                   </div>
                 </div>
                 <footer class="activity-card__footer">
-                  <span class="activity-card__meta-value">02 MAY 2026 • OPEN</span>
-                  <a href="#exchanges" class="text-link">Join workshop</a>
+                  <span class="activity-card__meta-value" data-i18n="activity.1.photos">12 PHOTOS</span>
+                  <a
+                    href="gallery.html#festival"
+                    class="text-link"
+                    aria-label="View the Timezrit Festival 2026 photo album"
+                    data-i18n="activity.1.cta"
+                    data-i18n-attr="aria-label:activity.1.ctaLabel"
+                    >View album</a
+                  >
                 </footer>
               </article>
 
-              <!-- Card: Youth Exchange -->
+              <!-- Card: African Youth Camp -->
               <article class="activity-card" data-category="exchange">
                 <div class="activity-card__body">
                   <div class="activity-media">
                     <picture>
-                      <source srcset="images/activity-exchange.webp" type="image/webp" />
+                      <source srcset="images/activities/camp.webp" type="image/webp" />
                       <img
-                        src="images/activity-exchange.jpg"
-                        alt="Fishing boats in a rocky cove at Tipaza on the Algerian coast"
+                        src="images/activities/camp.jpg"
+                        alt="Young people gathered around a campfire at the African Youth Camp"
+                        data-i18n-attr="alt:activity.2.alt"
                         width="1200"
                         height="900"
                         loading="lazy"
@@ -411,19 +468,196 @@
                   </div>
                   <div class="activity-card__content">
                     <div class="activity-card__meta">
-                      <span class="activity-card__tag">YOUTH EXCHANGE</span>
-                      <span class="activity-card__meta-value">4 DAYS</span>
+                      <span class="activity-card__tag" data-i18n="activity.2.tag">YOUTH EXCHANGE</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.2.meta">DESERT CAMP</span>
                     </div>
-                    <h3 class="activity-card__title">Timezrit × Tipaza Coastal Camp</h3>
-                    <p class="activity-card__description">
-                      Inter-wilaya youth exchange combining coastal heritage walks, theater games, and beach
-                      stewardship.
+                    <h3 class="activity-card__title" data-i18n="activity.2.title">African Youth Camp</h3>
+                    <p class="activity-card__description" data-i18n="activity.2.description">
+                      An exchange camp in the desert with tent life, shared meals, music and evenings around
+                      the campfire.
                     </p>
                   </div>
                 </div>
                 <footer class="activity-card__footer">
-                  <span class="activity-card__meta-value">15–18 MAY 2026 • 6 SPOTS LEFT</span>
-                  <a href="#exchanges" class="text-link">Apply now</a>
+                  <span class="activity-card__meta-value" data-i18n="activity.2.photos">7 PHOTOS</span>
+                  <a
+                    href="gallery.html#camp"
+                    class="text-link"
+                    aria-label="View the African Youth Camp photo album"
+                    data-i18n="activity.2.cta"
+                    data-i18n-attr="aria-label:activity.2.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: Lake Tonga, El Kala -->
+              <article class="activity-card" data-category="outdoor">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/tonga.webp" type="image/webp" />
+                      <img
+                        src="images/activities/tonga.jpg"
+                        alt="Wooded lakeshore covered in green duckweed at Lake Tonga in El Kala"
+                        data-i18n-attr="alt:activity.3.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.3.tag">OUTDOOR • NATURE</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.3.meta">EL KALA</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.3.title">Lake Tonga, El Kala</h3>
+                    <p class="activity-card__description" data-i18n="activity.3.description">
+                      A nature outing along the wooded shores and green waters of Lake Tonga in El Kala
+                      National Park.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.3.photos">5 PHOTOS</span>
+                  <a
+                    href="gallery.html#tonga"
+                    class="text-link"
+                    aria-label="View the Lake Tonga, El Kala photo album"
+                    data-i18n="activity.3.cta"
+                    data-i18n-attr="aria-label:activity.3.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: Tree Planting Campaign -->
+              <article class="activity-card" data-category="outdoor">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/planting.webp" type="image/webp" />
+                      <img
+                        src="images/activities/planting.jpg"
+                        alt="Volunteers in orange vests planting a tree sapling beside a wall"
+                        data-i18n-attr="alt:activity.4.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.4.tag">OUTDOOR • ENVIRONMENT</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.4.meta">VOLUNTEERS</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.4.title">Tree Planting Campaign</h3>
+                    <p class="activity-card__description" data-i18n="activity.4.description">
+                      Volunteers in orange vests planting saplings along walls, streets and public spaces
+                      across the community.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.4.photos">19 PHOTOS</span>
+                  <a
+                    href="gallery.html#planting"
+                    class="text-link"
+                    aria-label="View the Tree Planting Campaign photo album"
+                    data-i18n="activity.4.cta"
+                    data-i18n-attr="aria-label:activity.4.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: Spring Holiday Outing -->
+              <article class="activity-card" data-category="outdoor">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/spring.webp" type="image/webp" />
+                      <img
+                        src="images/activities/spring.jpg"
+                        alt="Children and families sharing picnics on a green hillside during the spring holiday outing"
+                        data-i18n-attr="alt:activity.5.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.5.tag">OUTDOOR • OUTING</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.5.meta">HILLS</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.5.title">Spring Holiday Outing</h3>
+                    <p class="activity-card__description" data-i18n="activity.5.description">
+                      A spring picnic in the green hills with drawing tables, games and shared meals for
+                      children and families.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.5.photos">10 PHOTOS</span>
+                  <a
+                    href="gallery.html#spring"
+                    class="text-link"
+                    aria-label="View the Spring Holiday Outing photo album"
+                    data-i18n="activity.5.cta"
+                    data-i18n-attr="aria-label:activity.5.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: Regional Soroban Championship -->
+              <article class="activity-card" data-category="leisure">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/championship.webp" type="image/webp" />
+                      <img
+                        src="images/activities/championship.jpg"
+                        alt="Aapalej Timezrit volunteers and youth in orange vests at the regional Soroban championship"
+                        data-i18n-attr="alt:activity.6.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.6.tag">LEISURE • SOROBAN</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.6.meta">REGIONAL</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.6.title">
+                      Regional Soroban Championship
+                    </h3>
+                    <p class="activity-card__description" data-i18n="activity.6.description">
+                      Aapalej Timezrit youth and volunteers taking part in the regional soroban championship
+                      at a sports hall.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.6.photos">4 PHOTOS</span>
+                  <a
+                    href="gallery.html#championship"
+                    class="text-link"
+                    aria-label="View the Regional Soroban Championship photo album"
+                    data-i18n="activity.6.cta"
+                    data-i18n-attr="aria-label:activity.6.ctaLabel"
+                    >View album</a
+                  >
                 </footer>
               </article>
             </div>
@@ -431,7 +665,7 @@
         </section>
 
         <!-- ================================================================
-             Youth exchange calendar & association pillars
+             Activities, exchanges & association pillars
              ================================================================ -->
         <section id="exchanges" class="exchanges">
           <div class="container section-pad">
@@ -439,11 +673,16 @@
               <!-- Mission & pillars -->
               <div id="about" class="exchanges-about">
                 <div class="exchanges-about__header">
-                  <span class="overline tone-secondary">EXCHANGE CALENDAR</span>
-                  <h2 class="section-title">Connecting Timezrit youth across Algeria</h2>
-                  <p class="section-text">
-                    As part of the national network of plein air and youth leisure associations, Aapalej Timezrit
-                    organizes seasonal exchanges with partner clubs from Boumerdès to Timimoun.
+                  <span class="overline tone-secondary" data-i18n="exchanges.overline"
+                    >ACTIVITIES &amp; EXCHANGES</span
+                  >
+                  <h2 class="section-title" data-i18n="exchanges.title">
+                    Connecting Timezrit youth across Algeria
+                  </h2>
+                  <p class="section-text" data-i18n="exchanges.text">
+                    Alongside its outdoor outings and local initiatives, Aapalej Timezrit takes part in camps,
+                    cultural events and youth exchanges that bring together young people from Timezrit and
+                    across Algeria.
                   </p>
                 </div>
 
@@ -453,9 +692,12 @@
                       >camping</span
                     >
                     <div class="pillar__content">
-                      <h3 class="pillar__title">Plein Air &amp; Eco-Trekking</h3>
-                      <p class="pillar__text">
-                        Safe, volunteer-led hikes, mountain camps, and environmental conservation days.
+                      <h3 class="pillar__title" data-i18n="pillars.outdoor.title">
+                        Plein Air &amp; Eco-Trekking
+                      </h3>
+                      <p class="pillar__text" data-i18n="pillars.outdoor.text">
+                        Nature outings to lakes and hills, tree-planting campaigns, and hands-on environmental
+                        action.
                       </p>
                     </div>
                   </div>
@@ -465,59 +707,122 @@
                       >palette</span
                     >
                     <div class="pillar__content">
-                      <h3 class="pillar__title">Creative Leisure</h3>
-                      <p class="pillar__text">
-                        Weekend photography, theater, board-game clubs, and youth leadership ateliers.
+                      <h3 class="pillar__title" data-i18n="pillars.creative.title">Creative Leisure</h3>
+                      <p class="pillar__text" data-i18n="pillars.creative.text">
+                        Community festivals, drawing and games for children, and educational competitions such
+                        as soroban.
                       </p>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <!-- Upcoming exchange timeline -->
+              <!-- Trips & activities summary -->
               <div class="schedule-card">
                 <div class="schedule-card__header">
-                  <h3 class="schedule-card__title">2026 Season Schedule</h3>
-                  <span class="schedule-badge tone-tertiary">REGISTRATIONS OPEN</span>
+                  <h3 class="schedule-card__title" data-i18n="schedule.title">
+                    Trips &amp; activities at a glance
+                  </h3>
+                  <span class="schedule-badge tone-tertiary" data-i18n="schedule.badge">FROM THE ARCHIVE</span>
                 </div>
 
                 <div class="schedule-list">
                   <div class="schedule-item">
                     <div class="schedule-item__main">
-                      <span class="schedule-item__date tone-secondary">24 APR 2026</span>
-                      <h4 class="schedule-item__title">Djurdjura Spring Ridge Trek</h4>
-                      <p class="schedule-item__note">Departure from Timezrit Youth House at 06:30</p>
-                    </div>
-                    <span class="schedule-item__status tone-muted">18 / 25 SPOTS</span>
-                  </div>
-
-                  <div class="schedule-item">
-                    <div class="schedule-item__main">
-                      <span class="schedule-item__date tone-tertiary">15–18 MAY 2026</span>
-                      <h4 class="schedule-item__title">Inter-Wilaya Exchange: Tipaza Coast</h4>
-                      <p class="schedule-item__note">
-                        Hosted with LAPALEJ Tipaza • Accommodation &amp; meals included
+                      <span class="schedule-item__date tone-secondary" data-i18n="schedule.1.date"
+                        >LEISURE &amp; CULTURE</span
+                      >
+                      <h4 class="schedule-item__title" data-i18n="schedule.1.title">
+                        Timezrit Festival 2026
+                      </h4>
+                      <p class="schedule-item__note" data-i18n="schedule.1.note">
+                        Children's shows, drawing tables and games in Timezrit.
                       </p>
                     </div>
-                    <span class="schedule-item__status tone-tertiary">6 SPOTS LEFT</span>
+                    <span class="schedule-item__status tone-muted" data-i18n="schedule.1.status"
+                      >12 PHOTOS</span
+                    >
                   </div>
 
                   <div class="schedule-item">
                     <div class="schedule-item__main">
-                      <span class="schedule-item__date tone-primary">06 JUN 2026</span>
-                      <h4 class="schedule-item__title">World Environment Day Trail Cleanup</h4>
-                      <p class="schedule-item__note">Open community action across Timezrit forest paths</p>
+                      <span class="schedule-item__date tone-tertiary" data-i18n="schedule.2.date"
+                        >YOUTH EXCHANGE</span
+                      >
+                      <h4 class="schedule-item__title" data-i18n="schedule.2.title">African Youth Camp</h4>
+                      <p class="schedule-item__note" data-i18n="schedule.2.note">
+                        Tents, shared meals, music and campfire nights in the desert.
+                      </p>
                     </div>
-                    <span class="schedule-item__status tone-secondary">OPEN TO ALL</span>
+                    <span class="schedule-item__status tone-tertiary" data-i18n="schedule.2.status"
+                      >7 PHOTOS</span
+                    >
                   </div>
 
                   <div class="schedule-item">
                     <div class="schedule-item__main">
-                      <span class="schedule-item__date tone-secondary">10–19 JUL 2026</span>
-                      <h4 class="schedule-item__title">National Summer Youth Camp</h4>
-                      <p class="schedule-item__note">Annual ten-day outdoor leadership &amp; cultural exchange</p>
+                      <span class="schedule-item__date tone-primary" data-i18n="schedule.3.date"
+                        >OUTDOOR &amp; PLEIN AIR</span
+                      >
+                      <h4 class="schedule-item__title" data-i18n="schedule.3.title">Lake Tonga, El Kala</h4>
+                      <p class="schedule-item__note" data-i18n="schedule.3.note">
+                        Wooded shores and lake views in El Kala National Park.
+                      </p>
                     </div>
-                    <span class="schedule-item__status tone-muted">EARLY LIST</span>
+                    <span class="schedule-item__status tone-secondary" data-i18n="schedule.3.status"
+                      >5 PHOTOS</span
+                    >
+                  </div>
+
+                  <div class="schedule-item">
+                    <div class="schedule-item__main">
+                      <span class="schedule-item__date tone-primary" data-i18n="schedule.4.date"
+                        >OUTDOOR &amp; PLEIN AIR</span
+                      >
+                      <h4 class="schedule-item__title" data-i18n="schedule.4.title">
+                        Tree Planting Campaign
+                      </h4>
+                      <p class="schedule-item__note" data-i18n="schedule.4.note">
+                        Volunteers planting saplings along walls and streets.
+                      </p>
+                    </div>
+                    <span class="schedule-item__status tone-secondary" data-i18n="schedule.4.status"
+                      >19 PHOTOS</span
+                    >
+                  </div>
+
+                  <div class="schedule-item">
+                    <div class="schedule-item__main">
+                      <span class="schedule-item__date tone-primary" data-i18n="schedule.5.date"
+                        >OUTDOOR &amp; PLEIN AIR</span
+                      >
+                      <h4 class="schedule-item__title" data-i18n="schedule.5.title">
+                        Spring Holiday Outing
+                      </h4>
+                      <p class="schedule-item__note" data-i18n="schedule.5.note">
+                        Picnics, drawing tables and games in the green hills.
+                      </p>
+                    </div>
+                    <span class="schedule-item__status tone-muted" data-i18n="schedule.5.status"
+                      >10 PHOTOS</span
+                    >
+                  </div>
+
+                  <div class="schedule-item">
+                    <div class="schedule-item__main">
+                      <span class="schedule-item__date tone-tertiary" data-i18n="schedule.6.date"
+                        >LEISURE &amp; CULTURE</span
+                      >
+                      <h4 class="schedule-item__title" data-i18n="schedule.6.title">
+                        Regional Soroban Championship
+                      </h4>
+                      <p class="schedule-item__note" data-i18n="schedule.6.note">
+                        Aapalej youth and volunteers at the regional competition.
+                      </p>
+                    </div>
+                    <span class="schedule-item__status tone-tertiary" data-i18n="schedule.6.status"
+                      >4 PHOTOS</span
+                    >
                   </div>
                 </div>
               </div>
@@ -525,62 +830,6 @@
           </div>
         </section>
 
-        <!-- ================================================================
-             Field gallery
-             ================================================================ -->
-        <section id="field-notes" class="band--field">
-          <div class="container section-pad stack-xl">
-            <div class="gallery-head">
-              <div class="gallery-head__copy">
-                <span class="overline tone-primary">FROM THE FIELD</span>
-                <h2 class="section-title">Moments from recent outings</h2>
-              </div>
-              <a
-                href="https://www.facebook.com/lapalej.timezrit/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-secondary gallery-follow"
-              >
-                <span>Follow on Facebook</span>
-                <span class="material-symbols-outlined icon-18" aria-hidden="true">arrow_outward</span>
-                <span class="sr-only">(opens in a new tab)</span>
-              </a>
-            </div>
-
-            <div class="gallery-grid">
-              <figure class="gallery-item gallery-item--wide">
-                <div class="gallery-frame">
-                  <picture>
-                    <source srcset="images/gallery-coast.webp" type="image/webp" />
-                    <img
-                      src="images/gallery-coast.jpg"
-                      alt="Sunlight breaking over the Mediterranean coast near Tipaza, Algeria"
-                      width="1600"
-                      height="900"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </picture>
-                </div>
-              </figure>
-              <figure class="gallery-item gallery-item--narrow">
-                <div class="gallery-frame">
-                  <picture>
-                    <source srcset="images/gallery-spring.webp" type="image/webp" />
-                    <img
-                      src="images/gallery-spring.jpg"
-                      alt="A lush green valley below the Djurdjura mountains in springtime"
-                      width="1200"
-                      height="900"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </picture>
-                </div>
-              </figure>
-            </div>
-          </div>
-        </section>
       </main>
 
       <!-- ==================================================================
@@ -594,6 +843,7 @@
                 <img
                   src="images/logo-emblem.png"
                   alt="Aapalej Timezrit logo"
+                  data-i18n-attr="alt:brand.logoAlt"
                   width="40"
                   height="40"
                   loading="lazy"
@@ -602,141 +852,36 @@
               </div>
               <div class="footer__brand-text">
                 <span class="footer__name">Aapalej Timezrit</span>
-                <span class="footer__desc">
+                <span class="footer__desc" data-i18n="footer.desc">
                   Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes
                 </span>
               </div>
             </div>
 
             <div class="footer__links">
-              <a href="#activities" class="footer-link">Activities</a>
-              <a href="#exchanges" class="footer-link">Exchanges</a>
+              <a href="index.html" class="footer-link" aria-current="page" data-i18n="footer.home">Home</a>
+              <a href="gallery.html" class="footer-link" data-i18n="footer.gallery">Gallery</a>
+              <a href="join.html" class="footer-link" data-i18n="footer.join">Join us</a>
               <a
                 href="https://www.facebook.com/lapalej.timezrit/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="footer-link footer-link--accent"
               >
-                Facebook Page
-                <span class="sr-only">(opens in a new tab)</span>
+                <span data-i18n="footer.facebook">Facebook Page</span>
+                <span class="sr-only" data-i18n="common.newTab">(opens in a new tab)</span>
               </a>
             </div>
           </div>
 
-          <details class="credits">
-            <summary class="credits__summary">Photo credits &amp; licenses</summary>
-            <ul class="credits__list">
-              <li>
-                “Village perché (Djurdjura)” by Rabah2204 —
-                <a
-                  href="https://commons.wikimedia.org/wiki/File:Village_perch%C3%A9_(Djurdjura).jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Wikimedia Commons</a
-                >,
-                <a
-                  href="https://creativecommons.org/licenses/by-sa/4.0/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >CC BY-SA 4.0</a
-                >
-                (cropped, resized, colour-adjusted).
-              </li>
-              <li>
-                “Merveilleux printemps (Djurdjura National Park)” by Rabah2204 —
-                <a
-                  href="https://commons.wikimedia.org/wiki/File:Merveilleux_printemps_(Djurdjura_National_Park).jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Wikimedia Commons</a
-                >,
-                <a
-                  href="https://creativecommons.org/licenses/by-sa/4.0/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >CC BY-SA 4.0</a
-                >
-                (cropped, resized, colour-adjusted).
-              </li>
-              <li>
-                “Parc national djurdjura, Bouira, Algerie” by Amine.Bentoutah —
-                <a
-                  href="https://commons.wikimedia.org/wiki/File:Parc_national_djurdjura,_Bouira,_Algerie.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Wikimedia Commons</a
-                >,
-                <a
-                  href="https://creativecommons.org/licenses/by-sa/3.0/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >CC BY-SA 3.0</a
-                >
-                (cropped, resized, colour-adjusted).
-              </li>
-              <li>
-                “A View of Chamomile flowers inside olive groves in the endagered rural province of Redjas” by
-                Souhil.Benaskeur —
-                <a
-                  href="https://commons.wikimedia.org/wiki/File:A_View_of_Chamomile_flowers_inside_olive_groves_in_the_endagered_rural_province_of_Redjas.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Wikimedia Commons</a
-                >,
-                <a
-                  href="https://creativecommons.org/licenses/by-sa/3.0/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >CC BY-SA 3.0</a
-                >
-                (resized, colour-adjusted).
-              </li>
-              <li>
-                “Tipaza Beach 2019 2” by Mohamed99001 —
-                <a
-                  href="https://commons.wikimedia.org/wiki/File:Tipaza_Beach_2019_2.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Wikimedia Commons</a
-                >,
-                <a
-                  href="https://creativecommons.org/licenses/by-sa/4.0/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >CC BY-SA 4.0</a
-                >
-                (cropped, resized).
-              </li>
-              <li>
-                “Tipaza Beach” by Muhammad.Bassam —
-                <a
-                  href="https://commons.wikimedia.org/wiki/File:Tipaza_Beach.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Wikimedia Commons</a
-                >,
-                <a
-                  href="https://creativecommons.org/licenses/by-sa/4.0/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >CC BY-SA 4.0</a
-                >
-                (cropped, resized).
-              </li>
-            </ul>
-            <p class="credits__note">
-              Photos are cropped, resized and colour-adjusted from the originals. Association logo and emblem ©
-              Aapalej Timezrit.
-            </p>
-          </details>
-
-          <p class="footer__copyright">
-            © 2026 Aapalej Timezrit — Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes.
+          <p class="footer__copyright" data-i18n="footer.copyright">
+            © 2026 Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes — Timezrit, Boumerdès. All rights reserved.
           </p>
         </div>
       </footer>
     </div>
 
+    <script src="js/i18n.js" defer></script>
     <script src="js/main.js" defer></script>
   </body>
 </html>

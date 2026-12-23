@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="meta.joinTitle">Join us — Aapalej Timezrit</title>
+
+    <meta
+      name="description"
+      content="Join Aapalej Timezrit: share your personal information to take part in outdoor outings, tree planting, camps, creative activities and youth exchanges in Timezrit, Boumerdès."
+      data-i18n-attr="content:meta.joinDescription"
+    />
+    <meta name="author" content="Aapalej Timezrit" />
+    <meta name="theme-color" content="#972b19" />
+
+    <!-- TODO: set the production URL once the site has a domain -->
+    <!-- <link rel="canonical" href="https://your-domain.example/join.html" /> -->
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aapalej Timezrit" />
+    <meta property="og:locale" content="en_US" data-i18n-attr="content:meta.locale" />
+    <meta
+      property="og:title"
+      content="Join us — Aapalej Timezrit"
+      data-i18n-attr="content:meta.joinTitle"
+    />
+    <meta
+      property="og:description"
+      content="Share your details to join Aapalej Timezrit activities and youth exchanges across Algeria."
+      data-i18n-attr="content:meta.joinSocialDescription"
+    />
+    <!-- TODO: use an absolute URL (https://your-domain.example/images/og-image.jpg) once the domain is live -->
+    <meta property="og:image" content="images/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Join us — Aapalej Timezrit"
+      data-i18n-attr="content:meta.joinTitle"
+    />
+    <meta
+      name="twitter:description"
+      content="Share your details to join Aapalej Timezrit activities and youth exchanges across Algeria."
+      data-i18n-attr="content:meta.joinSocialDescription"
+    />
+    <meta name="twitter:image" content="images/og-image.jpg" />
+
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+    <!-- Fonts & icons (loaded from Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Cairo:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+
+  <body>
+    <a href="#top" class="skip-link" data-i18n="common.skip">Skip to main content</a>
+
+    <div class="page">
+      <!-- ==================================================================
+           Header
+           ================================================================== -->
+      <header class="site-header">
+        <div class="container header-bar">
+          <a
+            href="index.html"
+            class="brand"
+            aria-label="Aapalej Timezrit — home page"
+            data-i18n-attr="aria-label:brand.homePage"
+          >
+            <img src="images/logo-emblem.png" alt="" width="40" height="40" class="brand__logo" />
+            <span class="brand__name">Aapalej Timezrit</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="primary-nav" data-i18n-attr="aria-label:nav.primaryLabel">
+            <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+            <a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+            <a href="join.html" class="nav-link" aria-current="page" data-i18n="nav.join">Join us</a>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              type="button"
+              class="lang-switch"
+              aria-label="Switch to Arabic"
+              title="Switch to Arabic"
+              data-lang-switch
+            >
+              <span class="lang-switch__label" data-lang-switch-label lang="ar" dir="rtl">العربية</span>
+            </button>
+
+            <button
+              type="button"
+              class="nav-toggle"
+              aria-controls="mobile-menu"
+              aria-expanded="false"
+              aria-label="Open menu"
+              data-mobile-nav-toggle
+            >
+              <span class="material-symbols-outlined icon-24" aria-hidden="true" data-icon="open">menu</span>
+              <span class="material-symbols-outlined icon-24" aria-hidden="true" data-icon="close" hidden>close</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile navigation panel -->
+        <nav
+          id="mobile-menu"
+          aria-label="Mobile navigation"
+          class="mobile-nav"
+          data-mobile-nav-menu
+          data-i18n-attr="aria-label:nav.mobileLabel"
+          hidden
+        >
+          <div class="mobile-nav__inner">
+            <a href="index.html" class="mobile-nav__link" data-i18n="nav.home">Home</a>
+            <a href="gallery.html" class="mobile-nav__link" data-i18n="nav.gallery">Gallery</a>
+            <a href="join.html" class="mobile-nav__link" aria-current="page" data-i18n="nav.join">Join us</a>
+          </div>
+        </nav>
+      </header>
+
+      <main id="top" tabindex="-1" class="page-main join-main">
+        <!-- ================================================================
+             Join us & personal information form
+             ================================================================ -->
+        <section class="band--field join-page" aria-labelledby="join-title">
+          <div class="container section-pad join-layout">
+            <div class="join-head">
+              <span class="overline tone-primary" data-i18n="join.overline">MEMBERSHIP</span>
+              <h1 id="join-title" class="section-title" data-i18n="join.title">Join Aapalej Timezrit</h1>
+              <p class="section-text join-lead" data-i18n="join.lead">
+                Tell us a little about yourself and the activities you are interested in. We will use these
+                details to welcome you and keep you updated about upcoming outings and exchanges.
+              </p>
+            </div>
+
+            <div class="join-grid">
+              <aside class="join-aside" aria-labelledby="join-why-title">
+                <div class="join-aside__intro">
+                  <h2 id="join-why-title" class="join-aside__title" data-i18n="join.why.title">
+                    Why join us?
+                  </h2>
+                  <p class="join-aside__text" data-i18n="join.why.text">
+                    Aapalej Timezrit is a volunteer youth association. Joining means taking part in outings,
+                    learning outdoors and meeting young people from across Algeria.
+                  </p>
+                </div>
+
+                <ul class="join-benefits">
+                  <li class="join-benefit">
+                    <span class="join-benefit__icon tone-secondary" aria-hidden="true">
+                      <span class="material-symbols-outlined icon-18">hiking</span>
+                    </span>
+                    <div class="join-benefit__body">
+                      <h3 class="join-benefit__title" data-i18n="join.why.outdoor.title">
+                        Outdoor adventures
+                      </h3>
+                      <p class="join-benefit__text" data-i18n="join.why.outdoor.text">
+                        Hikes, lake and mountain outings, and tree-planting days with other young volunteers.
+                      </p>
+                    </div>
+                  </li>
+
+                  <li class="join-benefit">
+                    <span class="join-benefit__icon tone-tertiary" aria-hidden="true">
+                      <span class="material-symbols-outlined icon-18">diversity_3</span>
+                    </span>
+                    <div class="join-benefit__body">
+                      <h3 class="join-benefit__title" data-i18n="join.why.exchange.title">
+                        Camps &amp; exchanges
+                      </h3>
+                      <p class="join-benefit__text" data-i18n="join.why.exchange.text">
+                        Meet young people from other wilayas through camps, festivals and youth exchanges.
+                      </p>
+                    </div>
+                  </li>
+
+                  <li class="join-benefit">
+                    <span class="join-benefit__icon tone-primary" aria-hidden="true">
+                      <span class="material-symbols-outlined icon-18">palette</span>
+                    </span>
+                    <div class="join-benefit__body">
+                      <h3 class="join-benefit__title" data-i18n="join.why.creative.title">
+                        Creative activities
+                      </h3>
+                      <p class="join-benefit__text" data-i18n="join.why.creative.text">
+                        Help organise festivals, drawing tables, games and educational competitions such as
+                        soroban.
+                      </p>
+                    </div>
+                  </li>
+
+                  <li class="join-benefit">
+                    <span class="join-benefit__icon tone-secondary" aria-hidden="true">
+                      <span class="material-symbols-outlined icon-18">volunteer_activism</span>
+                    </span>
+                    <div class="join-benefit__body">
+                      <h3 class="join-benefit__title" data-i18n="join.why.volunteer.title">Volunteering</h3>
+                      <p class="join-benefit__text" data-i18n="join.why.volunteer.text">
+                        Share your time and skills with the association, from logistics to supporting children.
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+
+                <div class="join-contact">
+                  <span class="join-contact__label" data-i18n="join.contact.label">Questions?</span>
+                  <a
+                    href="https://www.facebook.com/lapalej.timezrit/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-link join-contact__link"
+                  >
+                    <span data-i18n="join.contact.link">Message us on Facebook</span>
+                    <span class="material-symbols-outlined icon-16 icon-directional" aria-hidden="true"
+                      >arrow_outward</span
+                    >
+                    <span class="sr-only" data-i18n="common.newTab">(opens in a new tab)</span>
+                  </a>
+                </div>
+              </aside>
+
+              <section class="join-form-card" aria-labelledby="join-form-title">
+                <div class="join-form-card__header" data-join-form-header>
+                  <h2 id="join-form-title" class="join-form-card__title" data-i18n="join.form.title">
+                    Personal information
+                  </h2>
+                  <p class="join-form-card__note" data-i18n="join.form.requiredNote">
+                    Fields marked with * are required.
+                  </p>
+                </div>
+
+                <form class="join-form" data-join-form novalidate>
+                  <div class="form-grid">
+                    <div class="form-field form-field--full">
+                      <label class="form-label" for="join-name">
+                        <span data-i18n="join.field.name">Full name</span>
+                        <span class="form-required" aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        id="join-name"
+                        name="fullName"
+                        class="form-control"
+                        type="text"
+                        autocomplete="name"
+                        placeholder="e.g. Amina Benali"
+                        data-i18n-attr="placeholder:join.placeholder.name"
+                        aria-describedby="join-name-error"
+                        required
+                      />
+                      <p class="form-field__error" id="join-name-error" aria-live="polite" hidden></p>
+                    </div>
+
+                    <div class="form-field">
+                      <label class="form-label" for="join-dob">
+                        <span data-i18n="join.field.dob">Date of birth</span>
+                        <span class="form-required" aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        id="join-dob"
+                        name="dateOfBirth"
+                        class="form-control"
+                        type="date"
+                        autocomplete="bday"
+                        aria-describedby="join-dob-hint join-dob-error"
+                        required
+                      />
+                      <p class="form-hint" id="join-dob-hint" data-i18n="join.hint.dob">
+                        Used to match activities to your age group.
+                      </p>
+                      <p class="form-field__error" id="join-dob-error" aria-live="polite" hidden></p>
+                    </div>
+
+                    <div class="form-field">
+                      <label class="form-label" for="join-phone">
+                        <span data-i18n="join.field.phone">Phone number</span>
+                        <span class="form-required" aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        id="join-phone"
+                        name="phone"
+                        class="form-control"
+                        type="tel"
+                        inputmode="tel"
+                        autocomplete="tel"
+                        placeholder="05 55 00 00 00"
+                        data-i18n-attr="placeholder:join.placeholder.phone"
+                        aria-describedby="join-phone-error"
+                        required
+                      />
+                      <p class="form-field__error" id="join-phone-error" aria-live="polite" hidden></p>
+                    </div>
+
+                    <div class="form-field">
+                      <label class="form-label" for="join-email">
+                        <span data-i18n="join.field.email">Email address</span>
+                        <span class="form-required" aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        id="join-email"
+                        name="email"
+                        class="form-control"
+                        type="email"
+                        autocomplete="email"
+                        autocapitalize="none"
+                        spellcheck="false"
+                        placeholder="name@example.com"
+                        data-i18n-attr="placeholder:join.placeholder.email"
+                        aria-describedby="join-email-error"
+                        required
+                      />
+                      <p class="form-field__error" id="join-email-error" aria-live="polite" hidden></p>
+                    </div>
+
+                    <div class="form-field">
+                      <label class="form-label" for="join-location">
+                        <span data-i18n="join.field.location">Wilaya / commune</span>
+                        <span class="form-required" aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        id="join-location"
+                        name="location"
+                        class="form-control"
+                        type="text"
+                        autocomplete="address-level2"
+                        placeholder="e.g. Timezrit, Boumerdès"
+                        data-i18n-attr="placeholder:join.placeholder.location"
+                        aria-describedby="join-location-error"
+                        required
+                      />
+                      <p class="form-field__error" id="join-location-error" aria-live="polite" hidden></p>
+                    </div>
+
+                    <div class="form-field form-field--full">
+                      <label class="form-label" for="join-gender">
+                        <span data-i18n="join.field.gender">Gender</span>
+                        <span class="form-required" aria-hidden="true">*</span>
+                      </label>
+                      <select
+                        id="join-gender"
+                        name="gender"
+                        class="form-control"
+                        autocomplete="sex"
+                        aria-describedby="join-gender-error"
+                        required
+                      >
+                        <option value="" data-i18n="join.gender.placeholder">Select...</option>
+                        <option value="prefer-not-to-say" data-i18n="join.gender.prefer">
+                          Prefer not to say
+                        </option>
+                        <option value="female" data-i18n="join.gender.female">Female</option>
+                        <option value="male" data-i18n="join.gender.male">Male</option>
+                      </select>
+                      <p class="form-field__error" id="join-gender-error" aria-live="polite" hidden></p>
+                    </div>
+
+                    <fieldset
+                      class="form-fieldset form-field--full"
+                      aria-describedby="join-interests-hint join-interests-error"
+                    >
+                      <legend class="form-label">
+                        <span data-i18n="join.field.interests">Areas of interest</span>
+                        <span class="form-required" aria-hidden="true">*</span>
+                      </legend>
+                      <p class="form-hint" id="join-interests-hint" data-i18n="join.hint.interests">
+                        Select one or more.
+                      </p>
+                      <div class="form-checks">
+                        <label class="form-check">
+                          <input type="checkbox" name="interests" value="outdoor" />
+                          <span data-i18n="join.interest.outdoor">Outdoor trips &amp; hikes</span>
+                        </label>
+                        <label class="form-check">
+                          <input type="checkbox" name="interests" value="environment" />
+                          <span data-i18n="join.interest.environment">Tree planting &amp; environment</span>
+                        </label>
+                        <label class="form-check">
+                          <input type="checkbox" name="interests" value="exchange" />
+                          <span data-i18n="join.interest.exchange">Camps &amp; youth exchanges</span>
+                        </label>
+                        <label class="form-check">
+                          <input type="checkbox" name="interests" value="creative" />
+                          <span data-i18n="join.interest.creative">Creative &amp; cultural activities</span>
+                        </label>
+                      </div>
+                      <p class="form-field__error" id="join-interests-error" aria-live="polite" hidden></p>
+                    </fieldset>
+
+                    <div class="form-field form-field--full">
+                      <label class="form-label" for="join-message">
+                        <span data-i18n="join.field.message">Tell us about yourself (optional)</span>
+                      </label>
+                      <textarea
+                        id="join-message"
+                        name="message"
+                        class="form-control"
+                        rows="4"
+                        maxlength="600"
+                        placeholder="Share your interests, experience or questions..."
+                        data-i18n-attr="placeholder:join.placeholder.message"
+                      ></textarea>
+                    </div>
+
+                    <div class="form-field form-field--full">
+                      <label class="form-check form-check--consent" for="join-consent">
+                        <input
+                          id="join-consent"
+                          name="consent"
+                          type="checkbox"
+                          aria-describedby="join-consent-error"
+                          required
+                        />
+                        <span>
+                          <span data-i18n="join.field.consent">
+                            I agree to be contacted by Aapalej Timezrit about its activities.
+                          </span>
+                          <span class="form-required" aria-hidden="true">*</span>
+                        </span>
+                      </label>
+                      <p class="form-field__error" id="join-consent-error" aria-live="polite" hidden></p>
+                    </div>
+                  </div>
+
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-primary join-submit">
+                      <span class="material-symbols-outlined icon-18" aria-hidden="true">send</span>
+                      <span data-i18n="join.action.submit">Send my request</span>
+                    </button>
+                    <button type="reset" class="btn btn-secondary" data-i18n="join.action.reset">
+                      Clear form
+                    </button>
+                  </div>
+                  <p class="join-privacy" data-i18n="join.privacy">
+                    We only use your information to contact you about association activities.
+                  </p>
+                </form>
+
+                <div
+                  class="join-success"
+                  data-join-success
+                  role="status"
+                  aria-labelledby="join-success-title"
+                  tabindex="-1"
+                  hidden
+                >
+                  <span class="material-symbols-outlined join-success__icon" aria-hidden="true"
+                    >check_circle</span
+                  >
+                  <h2 class="join-success__title" id="join-success-title" data-join-success-title>
+                    Thank you!
+                  </h2>
+                  <p class="join-success__text" data-join-success-body>
+                    Your membership request has been recorded. We will contact you using the details you
+                    provided.
+                  </p>
+                  <div class="join-success__actions">
+                    <a href="gallery.html" class="btn btn-primary" data-i18n="join.success.gallery">
+                      Explore the gallery
+                    </a>
+                    <button
+                      type="button"
+                      class="btn btn-secondary"
+                      data-join-another
+                      data-i18n="join.success.another"
+                    >
+                      Submit another request
+                    </button>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ==================================================================
+           Footer
+           ================================================================== -->
+      <footer class="site-footer">
+        <div class="container footer__inner">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <div class="footer__logo-wrap">
+                <img
+                  src="images/logo-emblem.png"
+                  alt="Aapalej Timezrit logo"
+                  data-i18n-attr="alt:brand.logoAlt"
+                  width="40"
+                  height="40"
+                  loading="lazy"
+                  class="footer__logo"
+                />
+              </div>
+              <div class="footer__brand-text">
+                <span class="footer__name">Aapalej Timezrit</span>
+                <span class="footer__desc" data-i18n="footer.desc">
+                  Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes
+                </span>
+              </div>
+            </div>
+
+            <div class="footer__links">
+              <a href="index.html" class="footer-link" data-i18n="footer.home">Home</a>
+              <a href="gallery.html" class="footer-link" data-i18n="footer.gallery">Gallery</a>
+              <a href="join.html" class="footer-link" aria-current="page" data-i18n="footer.join">Join us</a>
+              <a
+                href="https://www.facebook.com/lapalej.timezrit/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link footer-link--accent"
+              >
+                <span data-i18n="footer.facebook">Facebook Page</span>
+                <span class="sr-only" data-i18n="common.newTab">(opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+
+          <details class="credits">
+            <summary class="credits__summary" data-i18n="footer.creditsSummary">
+              Photo credits
+            </summary>
+            <p class="credits__note" data-i18n="footer.creditsNote">
+              Association photographs are resized and compressed as WebP and JPEG for the web. Logo and
+              emblem © Aapalej Timezrit.
+            </p>
+          </details>
+
+          <p class="footer__copyright" data-i18n="footer.copyright">
+            © 2026 Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes — Timezrit, Boumerdès. All rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/i18n.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

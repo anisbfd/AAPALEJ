@@ -1,0 +1,1585 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="meta.galleryTitle">Field gallery — Aapalej Timezrit</title>
+
+    <meta
+      name="description"
+      content="Photo albums from Aapalej Timezrit outings and events: Timezrit Festival 2026, African Youth Camp, Lake Tonga, tree planting, spring outings, the regional championship and association moments."
+      data-i18n-attr="content:meta.galleryDescription"
+    />
+    <meta name="author" content="Aapalej Timezrit" />
+    <meta name="theme-color" content="#972b19" />
+
+    <!-- TODO: set the production URL once the site has a domain -->
+    <!-- <link rel="canonical" href="https://your-domain.example/gallery.html" /> -->
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aapalej Timezrit" />
+    <meta property="og:locale" content="en_US" data-i18n-attr="content:meta.locale" />
+    <meta
+      property="og:title"
+      content="Field gallery — Aapalej Timezrit"
+      data-i18n-attr="content:meta.galleryTitle"
+    />
+    <meta
+      property="og:description"
+      content="Browse 85 photos from Aapalej Timezrit events and outings across Algeria."
+      data-i18n-attr="content:meta.gallerySocialDescription"
+    />
+    <!-- TODO: use an absolute URL (https://your-domain.example/images/og-image.jpg) once the domain is live -->
+    <meta property="og:image" content="images/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Field gallery — Aapalej Timezrit"
+      data-i18n-attr="content:meta.galleryTitle"
+    />
+    <meta
+      name="twitter:description"
+      content="Browse 85 photos from Aapalej Timezrit events and outings across Algeria."
+      data-i18n-attr="content:meta.gallerySocialDescription"
+    />
+    <meta name="twitter:image" content="images/og-image.jpg" />
+
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+    <!-- Fonts & icons (loaded from Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Cairo:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+
+  <body>
+    <a href="#top" class="skip-link" data-i18n="common.skip">Skip to main content</a>
+
+    <div class="page">
+      <!-- ==================================================================
+           Header
+           ================================================================== -->
+      <header class="site-header">
+        <div class="container header-bar">
+          <a
+            href="index.html"
+            class="brand"
+            aria-label="Aapalej Timezrit — home page"
+            data-i18n-attr="aria-label:brand.homePage"
+          >
+            <img src="images/logo-emblem.png" alt="" width="40" height="40" class="brand__logo" />
+            <span class="brand__name">Aapalej Timezrit</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="primary-nav" data-i18n-attr="aria-label:nav.primaryLabel">
+            <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+            <a href="gallery.html" class="nav-link" aria-current="page" data-i18n="nav.gallery">Gallery</a>
+            <a href="join.html" class="nav-link" data-i18n="nav.join">Join us</a>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              type="button"
+              class="lang-switch"
+              aria-label="Switch to Arabic"
+              title="Switch to Arabic"
+              data-lang-switch
+            >
+              <span class="lang-switch__label" data-lang-switch-label lang="ar" dir="rtl">العربية</span>
+            </button>
+
+            <button
+              type="button"
+              class="nav-toggle"
+              aria-controls="mobile-menu"
+              aria-expanded="false"
+              aria-label="Open menu"
+              data-mobile-nav-toggle
+            >
+              <span class="material-symbols-outlined icon-24" aria-hidden="true" data-icon="open">menu</span>
+              <span class="material-symbols-outlined icon-24" aria-hidden="true" data-icon="close" hidden>close</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile navigation panel -->
+        <nav
+          id="mobile-menu"
+          aria-label="Mobile navigation"
+          class="mobile-nav"
+          data-mobile-nav-menu
+          data-i18n-attr="aria-label:nav.mobileLabel"
+          hidden
+        >
+          <div class="mobile-nav__inner">
+            <a href="index.html" class="mobile-nav__link" data-i18n="nav.home">Home</a>
+            <a href="gallery.html" class="mobile-nav__link" aria-current="page" data-i18n="nav.gallery">Gallery</a>
+            <a href="join.html" class="mobile-nav__link" data-i18n="nav.join">Join us</a>
+          </div>
+        </nav>
+      </header>
+
+      <main id="top" tabindex="-1" class="page-main gallery-main">
+        <!-- ================================================================
+             Field gallery
+             ================================================================ -->
+        <section id="field-notes" class="band--field gallery-page" aria-labelledby="gallery-title">
+          <div class="container section-pad stack-xl">
+            <div class="gallery-head">
+              <div class="gallery-head__copy">
+                <span class="overline tone-primary" data-i18n="gallery.overline">FROM THE FIELD</span>
+                <h1 id="gallery-title" class="section-title" data-i18n="gallery.title">Moments from recent outings</h1>
+              </div>
+              <a
+                href="https://www.facebook.com/lapalej.timezrit/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary gallery-follow"
+              >
+                <span data-i18n="gallery.follow">Follow on Facebook</span>
+                <span class="material-symbols-outlined icon-18 icon-directional" aria-hidden="true"
+                  >arrow_outward</span
+                >
+                <span class="sr-only" data-i18n="common.newTab">(opens in a new tab)</span>
+              </a>
+            </div>
+
+            <div class="gallery-toolbar">
+              <div
+                class="filter-group filter-group--gallery"
+                role="group"
+                aria-label="Filter gallery by event"
+                data-i18n-attr="aria-label:gallery.filterLabel"
+              >
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-gallery-filter="all"
+                  aria-pressed="true"
+                  aria-controls="photo-gallery"
+                >
+                  <span data-i18n="gallery.filter.all">All photos</span>
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-gallery-filter="festival"
+                  aria-pressed="false"
+                  aria-controls="photo-gallery"
+                >
+                  <span data-i18n="gallery.filter.festival">Timezrit Festival 2026</span>
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-gallery-filter="camp"
+                  aria-pressed="false"
+                  aria-controls="photo-gallery"
+                >
+                  <span data-i18n="gallery.filter.camp">African Youth Camp</span>
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-gallery-filter="tonga"
+                  aria-pressed="false"
+                  aria-controls="photo-gallery"
+                >
+                  <span data-i18n="gallery.filter.tonga">Lake Tonga, El Kala</span>
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-gallery-filter="planting"
+                  aria-pressed="false"
+                  aria-controls="photo-gallery"
+                >
+                  <span data-i18n="gallery.filter.planting">Tree Planting</span>
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-gallery-filter="spring"
+                  aria-pressed="false"
+                  aria-controls="photo-gallery"
+                >
+                  <span data-i18n="gallery.filter.spring">Spring Outing</span>
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-gallery-filter="championship"
+                  aria-pressed="false"
+                  aria-controls="photo-gallery"
+                >
+                  <span data-i18n="gallery.filter.championship">Regional Championship</span>
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-gallery-filter="moments"
+                  aria-pressed="false"
+                  aria-controls="photo-gallery"
+                >
+                  <span data-i18n="gallery.filter.moments">Association Moments</span>
+                </button>
+              </div>
+              <p class="gallery-status" data-gallery-status role="status">Showing all 85 photos.</p>
+            </div>
+
+            <div id="photo-gallery" class="gallery-grid gallery-grid--photos">
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-01.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-01.jpg"
+                    alt="Timezrit Festival 2026 — photo 1 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-02.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-02.jpg"
+                    alt="Timezrit Festival 2026 — photo 2 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-03.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-03.jpg"
+                    alt="Timezrit Festival 2026 — photo 3 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-04.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-04.jpg"
+                    alt="Timezrit Festival 2026 — photo 4 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="800"
+                    height="450"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-05.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-05.jpg"
+                    alt="Timezrit Festival 2026 — photo 5 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-06.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-06.jpg"
+                    alt="Timezrit Festival 2026 — photo 6 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-07.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-07.jpg"
+                    alt="Timezrit Festival 2026 — photo 7 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-08.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-08.jpg"
+                    alt="Timezrit Festival 2026 — photo 8 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-09.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-09.jpg"
+                    alt="Timezrit Festival 2026 — photo 9 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-10.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-10.jpg"
+                    alt="Timezrit Festival 2026 — photo 10 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-11.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-11.jpg"
+                    alt="Timezrit Festival 2026 — photo 11 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="festival">
+                <picture>
+                  <source srcset="images/gallery/festival/festival-12.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/festival/festival-12.jpg"
+                    alt="Timezrit Festival 2026 — photo 12 of 12"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.festival"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="camp">
+                <picture>
+                  <source srcset="images/gallery/camp/camp-01.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/camp/camp-01.jpg"
+                    alt="African Youth Camp — photo 1 of 7"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.camp"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="camp">
+                <picture>
+                  <source srcset="images/gallery/camp/camp-02.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/camp/camp-02.jpg"
+                    alt="African Youth Camp — photo 2 of 7"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.camp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="camp">
+                <picture>
+                  <source srcset="images/gallery/camp/camp-03.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/camp/camp-03.jpg"
+                    alt="African Youth Camp — photo 3 of 7"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.camp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="camp">
+                <picture>
+                  <source srcset="images/gallery/camp/camp-04.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/camp/camp-04.jpg"
+                    alt="African Youth Camp — photo 4 of 7"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.camp"
+                    width="599"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="camp">
+                <picture>
+                  <source srcset="images/gallery/camp/camp-05.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/camp/camp-05.jpg"
+                    alt="African Youth Camp — photo 5 of 7"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.camp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="camp">
+                <picture>
+                  <source srcset="images/gallery/camp/camp-06.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/camp/camp-06.jpg"
+                    alt="African Youth Camp — photo 6 of 7"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.camp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="camp">
+                <picture>
+                  <source srcset="images/gallery/camp/camp-07.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/camp/camp-07.jpg"
+                    alt="African Youth Camp — photo 7 of 7"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.camp"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="tonga">
+                <picture>
+                  <source srcset="images/gallery/tonga/tonga-01.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/tonga/tonga-01.jpg"
+                    alt="Lake Tonga, El Kala — photo 1 of 5"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.tonga"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="tonga">
+                <picture>
+                  <source srcset="images/gallery/tonga/tonga-02.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/tonga/tonga-02.jpg"
+                    alt="Lake Tonga, El Kala — photo 2 of 5"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.tonga"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="tonga">
+                <picture>
+                  <source srcset="images/gallery/tonga/tonga-03.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/tonga/tonga-03.jpg"
+                    alt="Lake Tonga, El Kala — photo 3 of 5"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.tonga"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="tonga">
+                <picture>
+                  <source srcset="images/gallery/tonga/tonga-04.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/tonga/tonga-04.jpg"
+                    alt="Lake Tonga, El Kala — photo 4 of 5"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.tonga"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="tonga">
+                <picture>
+                  <source srcset="images/gallery/tonga/tonga-05.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/tonga/tonga-05.jpg"
+                    alt="Lake Tonga, El Kala — photo 5 of 5"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.tonga"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-01.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-01.jpg"
+                    alt="Tree Planting — photo 1 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-02.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-02.jpg"
+                    alt="Tree Planting — photo 2 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-03.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-03.jpg"
+                    alt="Tree Planting — photo 3 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-04.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-04.jpg"
+                    alt="Tree Planting — photo 4 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-05.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-05.jpg"
+                    alt="Tree Planting — photo 5 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-06.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-06.jpg"
+                    alt="Tree Planting — photo 6 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-07.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-07.jpg"
+                    alt="Tree Planting — photo 7 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-08.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-08.jpg"
+                    alt="Tree Planting — photo 8 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-09.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-09.jpg"
+                    alt="Tree Planting — photo 9 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-10.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-10.jpg"
+                    alt="Tree Planting — photo 10 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-11.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-11.jpg"
+                    alt="Tree Planting — photo 11 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-12.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-12.jpg"
+                    alt="Tree Planting — photo 12 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-13.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-13.jpg"
+                    alt="Tree Planting — photo 13 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-14.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-14.jpg"
+                    alt="Tree Planting — photo 14 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-15.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-15.jpg"
+                    alt="Tree Planting — photo 15 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-16.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-16.jpg"
+                    alt="Tree Planting — photo 16 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-17.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-17.jpg"
+                    alt="Tree Planting — photo 17 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-18.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-18.jpg"
+                    alt="Tree Planting — photo 18 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="planting">
+                <picture>
+                  <source srcset="images/gallery/planting/planting-19.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/planting/planting-19.jpg"
+                    alt="Tree Planting — photo 19 of 19"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.planting"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-01.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-01.jpg"
+                    alt="Spring Outing — photo 1 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-02.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-02.jpg"
+                    alt="Spring Outing — photo 2 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-03.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-03.jpg"
+                    alt="Spring Outing — photo 3 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-04.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-04.jpg"
+                    alt="Spring Outing — photo 4 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-05.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-05.jpg"
+                    alt="Spring Outing — photo 5 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-06.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-06.jpg"
+                    alt="Spring Outing — photo 6 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-07.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-07.jpg"
+                    alt="Spring Outing — photo 7 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-08.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-08.jpg"
+                    alt="Spring Outing — photo 8 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-09.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-09.jpg"
+                    alt="Spring Outing — photo 9 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="800"
+                    height="662"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="spring">
+                <picture>
+                  <source srcset="images/gallery/spring/spring-10.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/spring/spring-10.jpg"
+                    alt="Spring Outing — photo 10 of 10"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.spring"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="championship">
+                <picture>
+                  <source srcset="images/gallery/championship/championship-01.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/championship/championship-01.jpg"
+                    alt="Regional Championship — photo 1 of 4"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.championship"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="championship">
+                <picture>
+                  <source srcset="images/gallery/championship/championship-02.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/championship/championship-02.jpg"
+                    alt="Regional Championship — photo 2 of 4"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.championship"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="championship">
+                <picture>
+                  <source srcset="images/gallery/championship/championship-03.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/championship/championship-03.jpg"
+                    alt="Regional Championship — photo 3 of 4"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.championship"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="championship">
+                <picture>
+                  <source srcset="images/gallery/championship/championship-04.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/championship/championship-04.jpg"
+                    alt="Regional Championship — photo 4 of 4"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.championship"
+                    width="800"
+                    height="623"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-01.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-01.jpg"
+                    alt="Association Moments — photo 1 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-02.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-02.jpg"
+                    alt="Association Moments — photo 2 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-03.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-03.jpg"
+                    alt="Association Moments — photo 3 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-04.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-04.jpg"
+                    alt="Association Moments — photo 4 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="450"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-05.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-05.jpg"
+                    alt="Association Moments — photo 5 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-06.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-06.jpg"
+                    alt="Association Moments — photo 6 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-07.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-07.jpg"
+                    alt="Association Moments — photo 7 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="798"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-08.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-08.jpg"
+                    alt="Association Moments — photo 8 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-09.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-09.jpg"
+                    alt="Association Moments — photo 9 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-10.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-10.jpg"
+                    alt="Association Moments — photo 10 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-11.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-11.jpg"
+                    alt="Association Moments — photo 11 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-12.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-12.jpg"
+                    alt="Association Moments — photo 12 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-13.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-13.jpg"
+                    alt="Association Moments — photo 13 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-14.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-14.jpg"
+                    alt="Association Moments — photo 14 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-15.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-15.jpg"
+                    alt="Association Moments — photo 15 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-16.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-16.jpg"
+                    alt="Association Moments — photo 16 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-17.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-17.jpg"
+                    alt="Association Moments — photo 17 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-18.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-18.jpg"
+                    alt="Association Moments — photo 18 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-19.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-19.jpg"
+                    alt="Association Moments — photo 19 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-20.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-20.jpg"
+                    alt="Association Moments — photo 20 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-21.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-21.jpg"
+                    alt="Association Moments — photo 21 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-22.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-22.jpg"
+                    alt="Association Moments — photo 22 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-23.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-23.jpg"
+                    alt="Association Moments — photo 23 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-24.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-24.jpg"
+                    alt="Association Moments — photo 24 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="573"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-25.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-25.jpg"
+                    alt="Association Moments — photo 25 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-26.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-26.jpg"
+                    alt="Association Moments — photo 26 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="533"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-27.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-27.jpg"
+                    alt="Association Moments — photo 27 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="533"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+              <figure class="gallery-item" data-gallery="moments">
+                <picture>
+                  <source srcset="images/gallery/moments/moments-28.webp" type="image/webp" />
+                  <img
+                    src="images/gallery/moments/moments-28.jpg"
+                    alt="Association Moments — photo 28 of 28"
+                    data-gallery-photo
+                    data-album-key="gallery.filter.moments"
+                    width="800"
+                    height="533"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ==================================================================
+           Footer
+           ================================================================== -->
+      <footer class="site-footer">
+        <div class="container footer__inner">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <div class="footer__logo-wrap">
+                <img
+                  src="images/logo-emblem.png"
+                  alt="Aapalej Timezrit logo"
+                  data-i18n-attr="alt:brand.logoAlt"
+                  width="40"
+                  height="40"
+                  loading="lazy"
+                  class="footer__logo"
+                />
+              </div>
+              <div class="footer__brand-text">
+                <span class="footer__name">Aapalej Timezrit</span>
+                <span class="footer__desc" data-i18n="footer.desc">
+                  Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes
+                </span>
+              </div>
+            </div>
+
+            <div class="footer__links">
+              <a href="index.html" class="footer-link" data-i18n="footer.home">Home</a>
+              <a href="gallery.html" class="footer-link" aria-current="page" data-i18n="footer.gallery">Gallery</a>
+              <a href="join.html" class="footer-link" data-i18n="footer.join">Join us</a>
+              <a
+                href="https://www.facebook.com/lapalej.timezrit/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link footer-link--accent"
+              >
+                <span data-i18n="footer.facebook">Facebook Page</span>
+                <span class="sr-only" data-i18n="common.newTab">(opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+
+          <details class="credits">
+            <summary class="credits__summary" data-i18n="footer.creditsSummary">
+              Photo credits
+            </summary>
+            <p class="credits__note" data-i18n="footer.creditsNote">
+              Association photographs are resized and compressed as WebP and JPEG for the web. Logo and
+              emblem © Aapalej Timezrit.
+            </p>
+          </details>
+
+          <p class="footer__copyright" data-i18n="footer.copyright">
+            © 2026 Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes — Timezrit, Boumerdès. All rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/i18n.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
