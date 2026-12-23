@@ -262,6 +262,10 @@
     },
 
     /* Activities */
+    "activities.title": {
+      en: "Explore our activities",
+      ar: "استكشف أنشطتنا",
+    },
     "activities.intro": {
       en: "Filter by track to explore outings and activities from Aapalej Timezrit: nature trips, tree planting, festivals, camps and youth exchanges.",
       ar: "صفِّ الأنشطة حسب المسار لاستكشاف رحلات وأنشطة أباليج تيمزريت: رحلات الطبيعة، التشجير، المهرجانات، المخيمات والتبادلات الشبابية.",
