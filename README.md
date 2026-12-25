@@ -3,16 +3,17 @@
 Static website for **Aapalej Timezrit** (Association Algérienne de Plein Air, Loisirs
 et Échanges de Jeunes) in Timezrit, Boumerdès: nature outings, tree planting, community
 festivals, camps and youth exchanges. It has a landing page (`index.html`), a dedicated
-photo gallery page (`gallery.html`) and a Join us page with a personal information form
-(`join.html`).
+activities page (`activities.html`), a photo gallery page (`gallery.html`) and a Join us
+page with a personal information form (`join.html`).
 
 The site is a **zero-dependency static website**: plain HTML, one hand-written CSS file
 and two small classic JavaScript files. There is no framework, no npm install and no build
-step. Open `index.html` in a browser or use any static server / VS Code Live Server.
+step. Open `index.html` in a browser to inspect the page, or use Vercel / a static server
+with clean-URL routing so the `/activities`, `/gallery` and `/join` links resolve.
 
 ## Tech stack
 
-- **HTML5** — `index.html`, `gallery.html` and `join.html`
+- **HTML5** — `index.html`, `activities.html`, `gallery.html` and `join.html`
 - **Plain CSS** — custom properties, Grid, Flexbox and media queries in `css/main.css`
 - **Classic JavaScript** — `js/i18n.js` and `js/main.js` loaded with `defer` (no modules, no bundler)
 - **Google Fonts** — Plus Jakarta Sans, Inter, JetBrains Mono, Cairo (Arabic) and Material Symbols
@@ -24,18 +25,21 @@ No installation or build command is needed.
 
 | Option                     | How                                                                      |
 | -------------------------- | ------------------------------------------------------------------------ |
-| Double-click               | Open `index.html` (or `gallery.html` / `join.html`) directly in your browser |
-| VS Code Live Server        | Right-click `index.html` → **Open with Live Server**                     |
+| Double-click               | Open `index.html` directly (page links use clean root URLs and need clean-URL routing) |
+| VS Code Live Server        | Right-click `index.html` → **Open with Live Server** (clean links need host rewrites) |
 | Any static server          | From this folder: `python3 -m http.server 8000` → `http://localhost:8000` |
 
-All asset paths are relative (`css/…`, `js/…`, `images/…`, `favicon.png`), so the folder
-can be renamed, moved or hosted at a domain root or in a sub-folder without changes.
+Asset paths are relative (`css/…`, `js/…`, `images/…`, `favicon.png`). Page links use
+clean root URLs (`/`, `/activities`, `/gallery`, `/join`) served by `vercel.json`; on a
+sub-folder deployment or another host, keep the files at the domain root or add equivalent
+clean-URL routing.
 
 ## Project structure
 
 ```
 .
-├── index.html                  # Landing page: hero, activities, exchanges, footer
+├── index.html                  # Landing page: hero, exchanges, footer
+├── activities.html             # Standalone activities page with category filters
 ├── gallery.html                # Standalone field gallery with album filters
 ├── join.html                   # Join us page with personal information form
 ├── css/
@@ -50,6 +54,11 @@ can be renamed, moved or hosted at a domain root or in a sub-folder without chan
 ├── Pictures/                   # Source archive: association photos (not loaded by the page)
 ├── favicon.png                 # Browser tab icon (64 × 64)
 ├── apple-touch-icon.png        # iOS home-screen icon (180 × 180)
+├── robots.txt                  # Crawler rules and sitemap URL
+├── sitemap.xml                 # Clean URLs for all four pages
+├── vercel.json                 # Clean URLs, trailing slash policy and cache headers
+├── head-snippets.html          # SEO head-tag reference
+├── README-SEO.md               # SEO setup and Search Console checklist
 ├── CREDITS.md                  # Photo sources, permissions and font/icon credits
 ├── README.md
 └── .editorconfig / .gitignore
@@ -57,11 +66,12 @@ can be renamed, moved or hosted at a domain root or in a sub-folder without chan
 
 ## Editing content
 
-Landing-page copy lives in `index.html`, gallery copy lives in `gallery.html` and Join us
-copy lives in `join.html`. Each band is marked with a comment: header, hero, activities and
-exchanges on the landing page, the field gallery on its own page, and the membership form on
-the Join us page. The shared header and footer are duplicated across all three HTML files —
-keep their navigation, links and credits in sync when editing them.
+Landing-page copy lives in `index.html`, activities copy lives in `activities.html`, gallery
+copy lives in `gallery.html` and Join us copy lives in `join.html`. Each band is marked with
+a comment: header, hero and exchanges on the landing page, the activities explorer on its own
+page, the field gallery on its own page, and the membership form on the Join us page. The
+shared header and footer are duplicated across all four HTML files — keep their navigation,
+links and credits in sync when editing them.
 
 ### Hero photo stack
 
@@ -93,8 +103,10 @@ keep their navigation, links and credits in sync when editing them.
   photo through the same `[data-photo-next]` trigger. Desktop and tablet keep the stacked
   photo pile unchanged.
 
-### Activities and filters
+### Activities and filters (`activities.html`)
 
+- The activities explorer is a standalone page in `activities.html`, linked from the header,
+  mobile menu and footer on all pages. Its heading is the page `<h1>` (`#activities-title`).
 - Each card is `<article class="activity-card" data-category="outdoor">`.
 - Each filter chip is `<button class="chip-filter" data-filter="outdoor" aria-pressed="false" aria-controls="activity-grid">`.
 - Matching is by value: the labels **All activities**, **Outdoor & Plein Air**,
@@ -103,7 +115,7 @@ keep their navigation, links and credits in sync when editing them.
 - The six cards mirror the real trip albums from `Pictures/`: Timezrit Festival 2026 and
   the Regional Soroban Championship (`leisure`), African Youth Camp (`exchange`), and Lake
   Tonga, Tree Planting and the Spring Holiday Outing (`outdoor`).
-- Each **View album** link is an album deep link such as `gallery.html#festival`
+- Each **View album** link is an album deep link such as `/gallery#festival`
   (`festival`, `camp`, `tonga`, `planting`, `spring`, `championship`); the gallery page
   applies the matching album filter on load and on `hashchange`.
 - To add a card, copy an `<article>`, change `data-category` to one of the existing values
@@ -115,7 +127,7 @@ keep their navigation, links and credits in sync when editing them.
 ### Gallery albums (`gallery.html`)
 
 - The gallery is a standalone page in `gallery.html`, linked from the header, mobile menu and
-  footer on both pages. Its section heading is the page `<h1>` (`#gallery-title`).
+  footer on all pages. Its section heading is the page `<h1>` (`#gallery-title`).
 - The field gallery grid is `#photo-gallery.gallery-grid--photos` with 85 `<figure>` items.
   Each item has `data-gallery="<album>"` and an image with `data-gallery-photo` and
   `data-album-key="gallery.filter.<album>"`.
@@ -124,7 +136,7 @@ keep their navigation, links and credits in sync when editing them.
   switching language; filter labels live under `gallery.filter.*` in `js/i18n.js`.
 - `js/main.js` updates `alt` text for every photo from the album name and photo number
   (`gallery.alt`), writes the live count into `[data-gallery-status]`, and hides non-matching
-  figures with the `hidden` attribute. Album hashes such as `gallery.html#festival` apply
+  figures with the `hidden` attribute. Album hashes such as `/gallery#festival` apply
   the matching filter on load and on `hashchange`; unknown hashes are ignored.
 - To add an album, add a filter button, a `gallery.filter.<album>` translation pair and
   matching `<figure>` items; no script changes are needed. To add photos to an existing album,
@@ -135,7 +147,7 @@ keep their navigation, links and credits in sync when editing them.
 
 ### Join us form (`join.html`)
 
-- `join.html` is linked from the header, mobile menu and footer on all three pages. It has a
+- `join.html` is linked from the header, mobile menu and footer on all four pages. It has a
   short “Why join us?” sidebar and a personal information form.
 - Form fields: full name, date of birth, phone, email, wilaya/commune, gender,
   areas of interest (outdoor, environment, exchange, creative), optional message and a
@@ -153,8 +165,8 @@ keep their navigation, links and credits in sync when editing them.
 
 ### Languages and translations
 
-- English is the default copy in `index.html` and `gallery.html`; Arabic lives in the
-  `translations` object in `js/i18n.js`, keyed by the `data-i18n` attributes in the HTML.
+- English is the default copy in all four HTML pages; Arabic lives in the `translations`
+  object in `js/i18n.js`, keyed by the `data-i18n` attributes in the HTML.
 - Text elements use `data-i18n="key"`. Attributes (image `alt`, `aria-label`, meta `content`)
   use `data-i18n-attr="attribute:key"`, with multiple pairs separated by `;`.
 - When adding new visible copy, add a key to both the `en` and `ar` entries in `js/i18n.js`,
@@ -173,12 +185,13 @@ keep their navigation, links and credits in sync when editing them.
 ### Navigation
 
 - The desktop primary navigation (`<nav aria-label="Primary navigation">`) and mobile
-  `#mobile-menu` contain **Home** (`index.html`), **Gallery** (`gallery.html`) and **Join us**
-  (`join.html`). Each page marks its own link with `aria-current="page"`.
-- The shared footer repeats Home, Gallery and Join us links, alongside the external Facebook
-  page link.
-- Keep the desktop/mobile lists and the header/footer markup in sync across `index.html` and
-  `gallery.html` when editing navigation.
+  `#mobile-menu` contain **Home** (`/`), **Activities** (`/activities`), **Gallery**
+  (`/gallery`) and **Join us** (`/join`). Each page marks its own link with
+  `aria-current="page"`.
+- The shared footer repeats Home, Activities, Gallery and Join us links, alongside the
+  external Facebook page link.
+- Keep the desktop/mobile lists and the header/footer markup in sync across all four HTML
+  files when editing navigation.
 - The language switch and mobile menu toggle sit in `.header-actions` at every breakpoint.
   The brand wordmark hides on very narrow phones (< 360px) so the header row still fits;
   from 768px the primary links replace the menu button.
@@ -210,8 +223,8 @@ keep their navigation, links and credits in sync when editing them.
    photo to the back), keeps `aria-hidden` in sync, runs the `.is-leaving` / `.is-returning`
    animation, and updates the caption, “1 / 6” counter and `#hero-photo-status` live region.
    On phones the same rotation produces a full-background crossfade.
-3. **Activity filter** (`index.html`) — toggles `aria-pressed` on chips, sets `hidden` on
-   non-matching cards and writes a status message into `#filter-status`.
+3. **Activity filter** (`activities.html`) — toggles `aria-pressed` on chips, sets `hidden`
+   on non-matching cards and writes a status message into `#filter-status`.
 4. **Gallery filter** (`gallery.html`) — toggles `aria-pressed` on album chips, hides
    non-matching photo figures, updates `[data-gallery-status]`, refreshes every photo's
    localized `alt` text and applies album deep links from the URL hash.
@@ -258,7 +271,7 @@ Gallery albums: `festival` (12), `camp` (7), `tonga` (5), `planting` (19), `spri
 - `favicon.png` (64 px) and `apple-touch-icon.png` (180 px) are in the project root.
 
 **Photo credits:** all photographs are association archive photos optimized for the web.
-See [CREDITS.md](CREDITS.md) and the footer disclosure shared by both pages.
+See [CREDITS.md](CREDITS.md) and the footer photo credits disclosure.
 
 ## Deployment
 
@@ -266,27 +279,35 @@ Upload the site files to any static host — GitHub Pages, Netlify, Vercel, Clou
 cPanel or classic web hosting:
 
 ```
-index.html   gallery.html   join.html   css/   js/   images/   favicon.png   apple-touch-icon.png
+index.html   activities.html   gallery.html   join.html   css/   js/   images/   favicon.png   apple-touch-icon.png
 ```
 
 `Pictures/` holds the full-resolution source archive and is not loaded by the site, so it
 does not need to be uploaded. All other paths are relative, so the site works from a domain
 root or a sub-path.
 
-- No build command, publish directory or server-side routing/redirects are required.
-- Relative URLs mean the site works from a domain root or a sub-path such as
-  `username.github.io/repo-name/` without configuration.
+- No build command or server-side code is required. `vercel.json` provides clean URLs
+(`/gallery`, `/join`, …) and cache headers; on GitHub Pages or `file://` use the `.html`
+files directly (the page links target clean root URLs, so Vercel is the intended host).
+Relative asset URLs keep CSS, JS and images working when the site is served from a domain
+root.
+
+- On Vercel: push the repository and import it (no build command, output directory `.`).
 - On GitHub Pages: push the repository, then **Settings → Pages → Deploy from a branch**
-  (root folder). Netlify Drop: drag the project folder into the browser.
+  (root folder), and change the clean root links if hosting under a sub-path.
+- Netlify Drop: drag the project folder into the browser (add clean-URL rewrites if you
+  want extensionless links).
 
 ### Before going live checklist
 
 - [x] Replace the placeholder stock photos with real association photos and update credits.
 - [ ] Confirm photo permissions/attributions for the association archive in `CREDITS.md`.
-- [ ] Set the production URL in `<link rel="canonical">` (commented out in `index.html` and
-      `gallery.html`).
-- [ ] Make `og:image` / `twitter:image` absolute URLs and add `og:url` (Open Graph requires
-      absolute URLs; see the TODO comments in both HTML files).
+- [x] Set the production URL in `<link rel="canonical">` and `og:url` on all four pages
+      (`https://aapalej-timezrit.vercel.app/…`).
+- [x] Make `og:image` / `twitter:image` absolute URLs, add image metadata and add
+      Organization JSON-LD to `index.html` (see `README-SEO.md` and `head-snippets.html`).
+- [ ] Replace `aapalej-timezrit.vercel.app` with the custom domain everywhere when available
+      (see `README-SEO.md` section 5).
 - [ ] Confirm the activity names, descriptions and photo counts in the cards and trips
       summary with the association.
 - [ ] Connect the Join us form (`join.html`) to a backend or form service endpoint so submitted
@@ -299,7 +320,7 @@ root or a sub-path.
 
 - Skip-to-content link as the first focusable element; `main` receives focus on activation.
 - Landmarks: `header`, `nav` (primary + mobile), `main`, `footer`, with `aria-label`s on
-  both pages; the current page link uses `aria-current="page"`.
+  all pages; the current page link uses `aria-current="page"`.
 - Hero photo stack: one overlay button labelled “Show next photo” with
   `aria-describedby` pointing at the `role="status"` photo announcement; non-top photos
   are `aria-hidden`, focus stays on the button while cycling, and the card transitions

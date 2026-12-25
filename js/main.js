@@ -4,8 +4,9 @@
  * Classic browser script (no modules, no build step): works when the page is
  * opened directly from disk or served by any static server.
  *
- * 1. Activity filter: chips toggle `aria-pressed`; cards are shown/hidden by
- *    their `data-category`, and the change is announced via `#filter-status`.
+ * 1. Activity filter (activities.html): chips toggle `aria-pressed`; cards are
+ *    shown/hidden by their `data-category`, and the change is announced via
+ *    `#filter-status`.
  * 2. Mobile navigation: the toggle button shows/hides `#mobile-menu`.
  *    The menu closes on link click, Escape (focus returns to the toggle) and
  *    when the viewport grows to the desktop layout.
@@ -14,7 +15,7 @@
  *    counter and screen-reader status.
  * 4. Gallery albums (gallery.html): chips filter the photo grid by event, update the live
  *    photo count, refresh localized alt text when the language changes and honour album
- *    deep links such as gallery.html#festival.
+ *    deep links such as /gallery#festival.
  * 5. Join us form (join.html): validates the personal-information fields with localized
  *    messages, shows a confirmation panel on success and refreshes visible errors when
  *    the language changes.

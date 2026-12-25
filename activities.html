@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="meta.activitiesTitle">Our activities — Aapalej Timezrit</title>
+
+    <meta
+      name="description"
+      content="Explore Aapalej Timezrit activities: outdoor trips, tree planting, community festivals, camps and youth exchanges in Timezrit, Boumerdès and across Algeria."
+      data-i18n-attr="content:meta.activitiesDescription"
+    />
+    <meta name="author" content="Aapalej Timezrit" />
+    <meta name="theme-color" content="#972b19" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://aapalej-timezrit.vercel.app/activities" />
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aapalej Timezrit" />
+    <meta property="og:url" content="https://aapalej-timezrit.vercel.app/activities" />
+    <meta property="og:locale" content="en_US" data-i18n-attr="content:meta.locale" />
+    <meta
+      property="og:title"
+      content="Our activities — Aapalej Timezrit"
+      data-i18n-attr="content:meta.activitiesTitle"
+    />
+    <meta
+      property="og:description"
+      content="Outdoor trips, tree planting, festivals, camps and youth exchanges with Aapalej Timezrit."
+      data-i18n-attr="content:meta.activitiesSocialDescription"
+    />
+    <meta property="og:image" content="https://aapalej-timezrit.vercel.app/images/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Children and volunteers at the Timezrit Festival 2026" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Our activities — Aapalej Timezrit"
+      data-i18n-attr="content:meta.activitiesTitle"
+    />
+    <meta
+      name="twitter:description"
+      content="Outdoor trips, tree planting, festivals, camps and youth exchanges with Aapalej Timezrit."
+      data-i18n-attr="content:meta.activitiesSocialDescription"
+    />
+    <meta name="twitter:image" content="https://aapalej-timezrit.vercel.app/images/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Children and volunteers at the Timezrit Festival 2026" />
+
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+    <!-- Fonts & icons (loaded from Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Cairo:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+
+  <body>
+    <a href="#top" class="skip-link" data-i18n="common.skip">Skip to main content</a>
+
+    <div class="page">
+      <!-- ==================================================================
+           Header
+           ================================================================== -->
+      <header class="site-header">
+        <div class="container header-bar">
+          <a
+            href="/"
+            class="brand"
+            aria-label="Aapalej Timezrit — home page"
+            data-i18n-attr="aria-label:brand.homePage"
+          >
+            <img src="images/logo-emblem.png" alt="" width="40" height="40" class="brand__logo" />
+            <span class="brand__name">Aapalej Timezrit</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="primary-nav" data-i18n-attr="aria-label:nav.primaryLabel">
+            <a href="/" class="nav-link" data-i18n="nav.home">Home</a>
+            <a href="/activities" class="nav-link" aria-current="page" data-i18n="nav.activities">Activities</a>
+            <a href="/gallery" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+            <a href="/join" class="nav-link" data-i18n="nav.join">Join us</a>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              type="button"
+              class="lang-switch"
+              aria-label="Switch to Arabic"
+              title="Switch to Arabic"
+              data-lang-switch
+            >
+              <span class="lang-switch__label" data-lang-switch-label lang="ar" dir="rtl">العربية</span>
+            </button>
+
+            <button
+              type="button"
+              class="nav-toggle"
+              aria-controls="mobile-menu"
+              aria-expanded="false"
+              aria-label="Open menu"
+              data-mobile-nav-toggle
+            >
+              <span class="material-symbols-outlined icon-24" aria-hidden="true" data-icon="open">menu</span>
+              <span class="material-symbols-outlined icon-24" aria-hidden="true" data-icon="close" hidden>close</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile navigation panel -->
+        <nav
+          id="mobile-menu"
+          aria-label="Mobile navigation"
+          class="mobile-nav"
+          data-mobile-nav-menu
+          data-i18n-attr="aria-label:nav.mobileLabel"
+          hidden
+        >
+          <div class="mobile-nav__inner">
+            <a href="/" class="mobile-nav__link" data-i18n="nav.home">Home</a>
+            <a href="/activities" class="mobile-nav__link" aria-current="page" data-i18n="nav.activities">Activities</a>
+            <a href="/gallery" class="mobile-nav__link" data-i18n="nav.gallery">Gallery</a>
+            <a href="/join" class="mobile-nav__link" data-i18n="nav.join">Join us</a>
+          </div>
+        </nav>
+      </header>
+
+      <main id="top" tabindex="-1" class="page-main activities-main">
+        <!-- ================================================================
+             Our Activities (filterable cards)
+             ================================================================ -->
+        <section id="activities" class="band--activities activities-page" aria-labelledby="activities-title">
+          <div class="container section-pad stack-xl">
+            <div class="section-head">
+              <div class="section-head__copy">
+                <span class="overline tone-primary" data-i18n="activities.overline">WHAT WE DO</span>
+                <h1 id="activities-title" class="section-title" data-i18n="activities.title">Our Activities</h1>
+                <p class="section-text" data-i18n="activities.intro">
+                  Filter by track to explore outings and activities from Aapalej Timezrit: nature trips, tree
+                  planting, festivals, camps and youth exchanges.
+                </p>
+              </div>
+
+              <!-- Filter chips (selected state is driven by aria-pressed in CSS) -->
+              <div
+                class="filter-group"
+                role="group"
+                aria-label="Filter activities by category"
+                data-i18n-attr="aria-label:activities.filterLabel"
+              >
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-filter="all"
+                  aria-pressed="true"
+                  aria-controls="activity-grid"
+                  data-i18n="activities.filter.all"
+                >
+                  All activities
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-filter="outdoor"
+                  aria-pressed="false"
+                  aria-controls="activity-grid"
+                  data-i18n="activities.filter.outdoor"
+                >
+                  Outdoor &amp; Plein Air
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-filter="leisure"
+                  aria-pressed="false"
+                  aria-controls="activity-grid"
+                  data-i18n="activities.filter.leisure"
+                >
+                  Leisure &amp; Culture
+                </button>
+                <button
+                  type="button"
+                  class="chip-filter"
+                  data-filter="exchange"
+                  aria-pressed="false"
+                  aria-controls="activity-grid"
+                  data-i18n="activities.filter.exchange"
+                >
+                  Youth Exchanges
+                </button>
+              </div>
+            </div>
+
+            <p id="filter-status" class="sr-only" role="status"></p>
+
+            <!-- Activity cards -->
+            <div id="activity-grid" class="activity-grid">
+              <!-- Card: Timezrit Festival 2026 -->
+              <article class="activity-card" data-category="leisure">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/festival.webp" type="image/webp" />
+                      <img
+                        src="images/activities/festival.jpg"
+                        alt="Children and volunteers gathered with a costume mascot at the Timezrit Festival 2026"
+                        data-i18n-attr="alt:activity.1.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.1.tag">LEISURE • FESTIVAL</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.1.meta">TIMEZRIT</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.1.title">Timezrit Festival 2026</h3>
+                    <p class="activity-card__description" data-i18n="activity.1.description">
+                      A community festival bringing together children and families for stage shows, drawing
+                      tables, games and a costume mascot.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.1.photos">12 PHOTOS</span>
+                  <a
+                    href="/gallery#festival"
+                    class="text-link"
+                    aria-label="View the Timezrit Festival 2026 photo album"
+                    data-i18n="activity.1.cta"
+                    data-i18n-attr="aria-label:activity.1.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: African Youth Camp -->
+              <article class="activity-card" data-category="exchange">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/camp.webp" type="image/webp" />
+                      <img
+                        src="images/activities/camp.jpg"
+                        alt="Young people gathered around a campfire at the African Youth Camp"
+                        data-i18n-attr="alt:activity.2.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.2.tag">YOUTH EXCHANGE</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.2.meta">DESERT CAMP</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.2.title">African Youth Camp</h3>
+                    <p class="activity-card__description" data-i18n="activity.2.description">
+                      An exchange camp in the desert with tent life, shared meals, music and evenings around
+                      the campfire.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.2.photos">7 PHOTOS</span>
+                  <a
+                    href="/gallery#camp"
+                    class="text-link"
+                    aria-label="View the African Youth Camp photo album"
+                    data-i18n="activity.2.cta"
+                    data-i18n-attr="aria-label:activity.2.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: Lake Tonga, El Kala -->
+              <article class="activity-card" data-category="outdoor">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/tonga.webp" type="image/webp" />
+                      <img
+                        src="images/activities/tonga.jpg"
+                        alt="Wooded lakeshore covered in green duckweed at Lake Tonga in El Kala"
+                        data-i18n-attr="alt:activity.3.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.3.tag">OUTDOOR • NATURE</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.3.meta">EL KALA</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.3.title">Lake Tonga, El Kala</h3>
+                    <p class="activity-card__description" data-i18n="activity.3.description">
+                      A nature outing along the wooded shores and green waters of Lake Tonga in El Kala
+                      National Park.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.3.photos">5 PHOTOS</span>
+                  <a
+                    href="/gallery#tonga"
+                    class="text-link"
+                    aria-label="View the Lake Tonga, El Kala photo album"
+                    data-i18n="activity.3.cta"
+                    data-i18n-attr="aria-label:activity.3.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: Tree Planting Campaign -->
+              <article class="activity-card" data-category="outdoor">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/planting.webp" type="image/webp" />
+                      <img
+                        src="images/activities/planting.jpg"
+                        alt="Volunteers in orange vests planting a tree sapling beside a wall"
+                        data-i18n-attr="alt:activity.4.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.4.tag">OUTDOOR • ENVIRONMENT</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.4.meta">VOLUNTEERS</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.4.title">Tree Planting Campaign</h3>
+                    <p class="activity-card__description" data-i18n="activity.4.description">
+                      Volunteers in orange vests planting saplings along walls, streets and public spaces
+                      across the community.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.4.photos">19 PHOTOS</span>
+                  <a
+                    href="/gallery#planting"
+                    class="text-link"
+                    aria-label="View the Tree Planting Campaign photo album"
+                    data-i18n="activity.4.cta"
+                    data-i18n-attr="aria-label:activity.4.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: Spring Holiday Outing -->
+              <article class="activity-card" data-category="outdoor">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/spring.webp" type="image/webp" />
+                      <img
+                        src="images/activities/spring.jpg"
+                        alt="Children and families sharing picnics on a green hillside during the spring holiday outing"
+                        data-i18n-attr="alt:activity.5.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.5.tag">OUTDOOR • OUTING</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.5.meta">HILLS</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.5.title">Spring Holiday Outing</h3>
+                    <p class="activity-card__description" data-i18n="activity.5.description">
+                      A spring picnic in the green hills with drawing tables, games and shared meals for
+                      children and families.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.5.photos">10 PHOTOS</span>
+                  <a
+                    href="/gallery#spring"
+                    class="text-link"
+                    aria-label="View the Spring Holiday Outing photo album"
+                    data-i18n="activity.5.cta"
+                    data-i18n-attr="aria-label:activity.5.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+
+              <!-- Card: Regional Soroban Championship -->
+              <article class="activity-card" data-category="leisure">
+                <div class="activity-card__body">
+                  <div class="activity-media">
+                    <picture>
+                      <source srcset="images/activities/championship.webp" type="image/webp" />
+                      <img
+                        src="images/activities/championship.jpg"
+                        alt="Aapalej Timezrit volunteers and youth in orange vests at the regional Soroban championship"
+                        data-i18n-attr="alt:activity.6.alt"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="activity-card__content">
+                    <div class="activity-card__meta">
+                      <span class="activity-card__tag" data-i18n="activity.6.tag">LEISURE • SOROBAN</span>
+                      <span class="activity-card__meta-value" data-i18n="activity.6.meta">REGIONAL</span>
+                    </div>
+                    <h3 class="activity-card__title" data-i18n="activity.6.title">
+                      Regional Soroban Championship
+                    </h3>
+                    <p class="activity-card__description" data-i18n="activity.6.description">
+                      Aapalej Timezrit youth and volunteers taking part in the regional soroban championship
+                      at a sports hall.
+                    </p>
+                  </div>
+                </div>
+                <footer class="activity-card__footer">
+                  <span class="activity-card__meta-value" data-i18n="activity.6.photos">4 PHOTOS</span>
+                  <a
+                    href="/gallery#championship"
+                    class="text-link"
+                    aria-label="View the Regional Soroban Championship photo album"
+                    data-i18n="activity.6.cta"
+                    data-i18n-attr="aria-label:activity.6.ctaLabel"
+                    >View album</a
+                  >
+                </footer>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ==================================================================
+           Footer
+           ================================================================== -->
+      <footer class="site-footer">
+        <div class="container footer__inner">
+          <div class="footer__top">
+            <div class="footer__brand">
+              <div class="footer__logo-wrap">
+                <img
+                  src="images/logo-emblem.png"
+                  alt="Aapalej Timezrit logo"
+                  data-i18n-attr="alt:brand.logoAlt"
+                  width="40"
+                  height="40"
+                  loading="lazy"
+                  class="footer__logo"
+                />
+              </div>
+              <div class="footer__brand-text">
+                <span class="footer__name">Aapalej Timezrit</span>
+                <span class="footer__desc" data-i18n="footer.desc">
+                  Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes
+                </span>
+              </div>
+            </div>
+
+            <div class="footer__links">
+              <a href="/" class="footer-link" data-i18n="footer.home">Home</a>
+              <a href="/activities" class="footer-link" aria-current="page" data-i18n="footer.activities">Activities</a>
+              <a href="/gallery" class="footer-link" data-i18n="footer.gallery">Gallery</a>
+              <a href="/join" class="footer-link" data-i18n="footer.join">Join us</a>
+              <a
+                href="https://www.facebook.com/lapalej.timezrit/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link footer-link--accent"
+              >
+                <span data-i18n="footer.facebook">Facebook Page</span>
+                <span class="sr-only" data-i18n="common.newTab">(opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+
+          <details class="credits">
+            <summary class="credits__summary" data-i18n="footer.creditsSummary">
+              Photo credits
+            </summary>
+            <p class="credits__note" data-i18n="footer.creditsNote">
+              Association photographs are resized and compressed as WebP and JPEG for the web. Logo and
+              emblem © Aapalej Timezrit.
+            </p>
+          </details>
+
+          <p class="footer__copyright" data-i18n="footer.copyright">
+            © 2026 Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes — Timezrit, Boumerdès. All rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/i18n.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

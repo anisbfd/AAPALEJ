@@ -36,6 +36,18 @@
       en: "en_US",
       ar: "ar_DZ",
     },
+    "meta.activitiesTitle": {
+      en: "Our activities — Aapalej Timezrit",
+      ar: "أنشطتنا — أباليج تيمزريت",
+    },
+    "meta.activitiesDescription": {
+      en: "Explore Aapalej Timezrit activities: outdoor trips, tree planting, community festivals, camps and youth exchanges in Timezrit, Boumerdès and across Algeria.",
+      ar: "اكتشف أنشطة أباليج تيمزريت: رحلات الهواء الطلق، حملات التشجير، المهرجانات المجتمعية، المخيمات والتبادلات الشبابية في تيمزريت، بومرداس وعبر الجزائر.",
+    },
+    "meta.activitiesSocialDescription": {
+      en: "Outdoor trips, tree planting, festivals, camps and youth exchanges with Aapalej Timezrit.",
+      ar: "رحلات الهواء الطلق والتشجير والمهرجانات والمخيمات والتبادلات الشبابية مع أباليج تيمزريت.",
+    },
     "meta.galleryTitle": {
       en: "Field gallery — Aapalej Timezrit",
       ar: "معرض الصور — أباليج تيمزريت",
@@ -93,6 +105,10 @@
     "nav.home": {
       en: "Home",
       ar: "الرئيسية",
+    },
+    "nav.activities": {
+      en: "Activities",
+      ar: "الأنشطة",
     },
     "nav.gallery": {
       en: "Gallery",
@@ -262,9 +278,13 @@
     },
 
     /* Activities */
+    "activities.overline": {
+      en: "WHAT WE DO",
+      ar: "ماذا نفعل",
+    },
     "activities.title": {
-      en: "Explore our activities",
-      ar: "استكشف أنشطتنا",
+      en: "Our Activities",
+      ar: "أنشطتنا",
     },
     "activities.intro": {
       en: "Filter by track to explore outings and activities from Aapalej Timezrit: nature trips, tree planting, festivals, camps and youth exchanges.",
@@ -909,6 +929,10 @@
     "footer.home": {
       en: "Home",
       ar: "الرئيسية",
+    },
+    "footer.activities": {
+      en: "Activities",
+      ar: "الأنشطة",
     },
     "footer.gallery": {
       en: "Gallery",

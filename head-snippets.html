@@ -1,0 +1,47 @@
+<!-- ============================================================
+  HEAD SNIPPETS - reference only.
+  The canonical, Open Graph, Twitter and JSON-LD tags below are
+  already applied in the <head> of index.html, activities.html,
+  gallery.html and join.html. Keep the production URL in sync
+  in the four pages, sitemap.xml, robots.txt and this file if
+  the site moves to a custom domain.
+  Base URL: https://aapalej-timezrit.vercel.app
+============================================================ -->
+
+<!-- ===== Shared by all four pages ===== -->
+<link rel="canonical" href="https://aapalej-timezrit.vercel.app/PAGE_PATH">
+<meta property="og:url" content="https://aapalej-timezrit.vercel.app/PAGE_PATH">
+<meta property="og:image" content="https://aapalej-timezrit.vercel.app/images/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Children and volunteers at the Timezrit Festival 2026">
+<meta name="twitter:image" content="https://aapalej-timezrit.vercel.app/images/og-image.jpg">
+<meta name="twitter:image:alt" content="Children and volunteers at the Timezrit Festival 2026">
+
+<!-- PAGE_PATH values (clean URLs, matching vercel.json cleanUrls):
+  index.html      -> /            (canonical: https://aapalej-timezrit.vercel.app/)
+  activities.html -> /activities
+  gallery.html    -> /gallery
+  join.html       -> /join
+-->
+
+<!-- ===== index.html only: Organization structured data ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Aapalej Timezrit",
+  "alternateName": "Association Algérienne de Plein Air, Loisirs et Échanges de Jeunes",
+  "url": "https://aapalej-timezrit.vercel.app/",
+  "logo": "https://aapalej-timezrit.vercel.app/images/logo-emblem.png",
+  "description": "Youth association in Timezrit, Boumerdès, organising outdoor trips, creative leisure activities, youth exchanges and child welfare programmes across Algeria.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Timezrit",
+    "addressRegion": "Boumerdès",
+    "addressCountry": "DZ"
+  },
+  "sameAs": ["https://www.facebook.com/lapalej.timezrit/"]
+}
+</script>

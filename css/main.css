@@ -1149,6 +1149,16 @@ html[dir="rtl"] .icon-directional {
   background: var(--color-surface-container-low);
 }
 
+.activities-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.activities-page {
+  flex: 1;
+  border-block: 0;
+}
+
 .section-head {
   display: flex;
   flex-direction: column;
@@ -2588,6 +2598,24 @@ html[lang="ar"] .join-success__text {
   }
 
   /* Activities explorer */
+  .activities-page .section-pad {
+    padding-top: 24px;
+    padding-bottom: 40px;
+  }
+
+  .activities-page .stack-xl {
+    gap: 18px;
+  }
+
+  .activities-page .section-title {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  html[lang="ar"] .activities-page .section-title {
+    line-height: 1.45;
+  }
+
   .section-head {
     gap: var(--gutter-md);
   }
